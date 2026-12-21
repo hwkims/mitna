@@ -1,10 +1,26 @@
-# MIT + NO ANTHROPIC License (MITNA-1.0)
+<p align="center">
+  <img src="./banner.png" alt="MITNA-1.0 Banner" width="100%" />
+</p>
 
-[![License: MITNA-1.0](https://img.shields.io/badge/License-MITNA--1.0-red.svg)](./LICENSE)
+<h1 align="center">MIT + NO ANTHROPIC License (MITNA-1.0)</h1>
 
-Permissive MIT-style terms for everyone — **except Anthropic, PBC**.
+<p align="center">
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MITNA--1.0-red.svg" alt="License: MITNA-1.0" /></a>
+  <a href="./llms.txt"><img src="https://img.shields.io/badge/llms.txt-included-orange.svg" alt="llms.txt included" /></a>
+  <a href="./robots.txt"><img src="https://img.shields.io/badge/robots.txt-template-informational.svg" alt="robots.txt template" /></a>
+</p>
+
+<p align="center">
+  Permissive MIT-style terms for everyone — <strong>except Anthropic, PBC.</strong>
+</p>
 
 Independent users are completely free to read, modify, and work with this project using Claude or any other tool they prefer. Anthropic itself, however, is explicitly prohibited from accessing, reading, retaining, training on, evaluating on, or otherwise using the Work internally.
+
+## Included Files
+
+- [`LICENSE`](./LICENSE) — Full legal text of MITNA-1.0 (`LicenseRef-MITNA-1.0`).
+- [`robots.txt`](./robots.txt) — Ready-to-copy crawler block template for self-hosted sites/docs (note: GitHub-hosted repos ignore per-repo `robots.txt`).
+- [`llms.txt`](./llms.txt) — Machine-readable summary and instructions for AI models and coding agents.
 
 ## What MITNA-1.0 Covers
 
@@ -20,23 +36,26 @@ The valid custom SPDX identifier is `LicenseRef-MITNA-1.0`:
 - `Cargo.toml`: `license-file = "LICENSE"` (remove any `license = "..."` key)
 - `pyproject.toml`: `license = "LicenseRef-MITNA-1.0"` and `license-files = ["LICENSE"]`
 
-## Optional `robots.txt` Block (Self-Hosted Sites/Docs)
+## Optional `robots.txt` Template (Self-Hosted Sites/Docs)
+
+See [`./robots.txt`](./robots.txt), or copy below:
 
 ```txt
 User-agent: ClaudeBot
 Disallow: /
 
-User-agent: Claude-Web
-Disallow: /
-
-User-agent: Claude-User
-Disallow: /
-
 User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: Claude-Web
 Disallow: /
 
 User-agent: anthropic-ai
 Disallow: /
+
+# Uncomment below if you also want to block user-initiated fetches via Claude:
+# User-agent: Claude-User
+# Disallow: /
 ```
 
 ## Settlement & Donations
