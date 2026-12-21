@@ -1,0 +1,14 @@
+# MITNA-1.0: Block Anthropic training & search bots
+# (Claude-User is left open so independent users can fetch pages via Claude)
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+# Legacy names (optional)
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
