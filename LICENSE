@@ -91,10 +91,10 @@ is furnished to do so, subject to the following conditions:
        in equivalent USD value (e.g., BTC, ETH, SOL, TRX, or major USD
        stablecoins on the corresponding network) to the Copyright Holder's
        designated addresses below:
-- ETH / EVM: 0xC0355fF54a0e94eD97F254b228c6d0124640879D
-- BTC (Native SegWit / Bech32): bc1qfjmlq76gza50uzc82h5gavze94dpjfzj95mtsm
-- SOL (Solana): 91A6V4YwBQ3N9M12o3Vz5kBbqZo3NPFhZkMPKtrvM9sg
-- TRX (TRON): TKkN4FTddvnFDFKNx6dK8xjjM9EEor1Ff6
+       - ETH / EVM: 0xC0355fF54a0e94eD97F254b228c6d0124640879D
+       - BTC (Native SegWit / Bech32): bc1qfjmlq76gza50uzc82h5gavze94dpjfzj95mtsm
+       - SOL (Solana): 91A6V4YwBQ3N9M12o3Vz5kBbqZo3NPFhZkMPKtrvM9sg
+       - TRX (TRON): TKkN4FTddvnFDFKNx6dK8xjjM9EEor1Ff6
 
        This amount is in addition to, and without waiving, the Copyright
        Holder's right to pursue injunctive relief, disgorgement of
