@@ -6,9 +6,13 @@ Disallow: /
 User-agent: Claude-SearchBot
 Disallow: /
 
-# Legacy names (optional)
+# Legacy names
 User-agent: Claude-Web
 Disallow: /
 
 User-agent: anthropic-ai
 Disallow: /
+
+# Allow standard search engines for organic traffic
+User-agent: *
+Allow: /
