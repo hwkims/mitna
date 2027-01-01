@@ -1,7 +1,6 @@
 <p align="center">
   <img src="./banner.png" alt="MITNA-1.0 Banner" width="100%" />
-</p>
-[![License: MITNA-1.0](https://img.shields.io/badge/License-MITNA--1.0-red.svg)](https://github.com/hwkims/mitna/blob/main/LICENSE)
+</p> 
 <h1 align="center">MIT + NO ANTHROPIC License (MITNA-1.0)</h1>
 
 <p align="center">
