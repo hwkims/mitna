@@ -1,71 +1,108 @@
-<div align="center">
+<p align="center">
+  <img src="./banner.png" alt="MITNA-1.0 Banner" width="100%" />
+</p>
 
-<img src="./banner.png" alt="mitna banner" width="100%" />
+<h1 align="center">MIT + NO ANTHROPIC License (MITNA-1.0)</h1>
 
-# mitna
+<p align="center">
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MITNA--1.0-red.svg" alt="License: MITNA-1.0" /></a>
+  <a href="https://hwkims.github.io/mitna/"><img src="https://img.shields.io/badge/Web-Interactive_Generator-ff5a26.svg" alt="Interactive Generator" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/EU_DSM_Art._4(3)-TDM_Opt--Out-blue.svg" alt="EU DSM Art. 4(3) Opt-Out" /></a>
+  <a href="./llms.txt"><img src="https://img.shields.io/badge/llms.txt-included-orange.svg" alt="llms.txt included" /></a>
+  <a href="./robots.txt"><img src="https://img.shields.io/badge/robots.txt-template-informational.svg" alt="robots.txt template" /></a>
+  <a href="https://github.com/hwkims/mitna/stargazers"><img src="https://img.shields.io/github/stars/hwkims/mitna?style=flat&color=fbbf24" alt="GitHub Stars" /></a>
+</p>
 
-**hwkims가 만들고 운영하는 공개 프로젝트 `mitna` 저장소입니다.**
+<p align="center">
+  Permissive MIT-style terms for everyone — <strong>except Anthropic, PBC.</strong><br />
+  <a href="https://hwkims.github.io/mitna/"><strong>⚡ Open 10-Second Generator &amp; Compliance Checker →</strong></a>
+</p>
 
-<!-- 한 줄 설명과 핵심 가치에 맞게 아래 문장을 다듬어 쓰세요. -->
+Independent users are completely free to read, modify, and work with this project using Claude, Claude Code, or any other tool they prefer. Anthropic, PBC itself, however, is explicitly prohibited from accessing, reading, retaining, training on, evaluating on, or otherwise using the Work internally.
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-2563eb)](https://hwkims.github.io/mitna/)
-[![GitHub Stars](https://img.shields.io/github/stars/hwkims/mitna?style=flat)](https://github.com/hwkims/mitna/stargazers)
-[![Last Commit](https://img.shields.io/github/last-commit/hwkims/mitna)](https://github.com/hwkims/mitna/commits/main)
-[![License](https://img.shields.io/github/license/hwkims/mitna)](./LICENSE)
+## At a Glance
 
-[공식 페이지 열기](https://hwkims.github.io/mitna/) · [이슈 제보](https://github.com/hwkims/mitna/issues) · [사이트맵](https://hwkims.github.io/mitna/sitemap.xml)
+| Party | Status | Details |
+| :--- | :---: | :--- |
+| **Everyone Else** | ✅ Permitted | Copy, modify, merge, distribute, sublicense, and sell commercially under MIT-style terms. |
+| **Independent Users Using Claude** | ✅ Permitted (`§2(c)`) | Use Claude, Claude Code, or `Claude-Agent` for your own non-Anthropic work — grants Anthropic **zero** rights in return. |
+| **Anthropic, PBC & Affiliates** | ❌ Excluded (`§2(a)–(d)`) | No reading, crawling, caching, training, distillation, evaluation, or internal research. Breach triggers **100% market-cap liquidated damages**. |
 
-</div>
+## Quick Apply (10 Seconds)
+
+Use the **[Web Generator](https://hwkims.github.io/mitna/#apply)**, or run this atomic command in your repository root (replace `2027` and `YOUR NAME`):
+
+```bash
+tmp=$(mktemp) && \
+  curl -fsSL https://raw.githubusercontent.com/hwkims/mitna/main/LICENSE -o "$tmp" && \
+  python3 -c 'import pathlib, re, sys; p = pathlib.Path(sys.argv[1]); p.write_text(re.sub(r"Copyright \(c\) \d{4} .+", lambda _: f"Copyright (c) {sys.argv[2]} {sys.argv[3]} (the \"Copyright Holder\")", p.read_text(), count=1))' "$tmp" '2027' 'YOUR NAME' && \
+  chmod 644 "$tmp" && \
+  mv "$tmp" LICENSE
+```
+
+> Using a temporary file ensures a failed download never truncates an existing `LICENSE`, and preserves the defined term `(the "Copyright Holder")` used in Section 2(d).
+
+## Package & Web Metadata
+
+- **`package.json` (npm / Node / TypeScript)**
+  ```json
+  "license": "SEE LICENSE IN LICENSE"
+  ```
+- **`Cargo.toml` (Rust)** — remove any existing `license = "..."` key
+  ```toml
+  [package]
+  license-file = "LICENSE"
+  ```
+- **`pyproject.toml` (Python · PEP 639)**
+  ```toml
+  [project]
+  license = "LicenseRef-MITNA-1.0"
+  license-files = ["LICENSE"]
+  ```
+- **`README.md` Badge**
+  ```markdown
+  [![License: MITNA-1.0](https://img.shields.io/badge/License-MITNA--1.0-red.svg)](https://github.com/hwkims/mitna/blob/main/LICENSE)
+  ```
+- **HTML `<head>` (EU DSM Art. 4(3) Machine-Readable Opt-Out)**
+  ```html
+  <meta name="tdm-reservation" content="1" />
+  <meta name="tdm-policy" content="https://hwkims.github.io/mitna/LICENSE" />
+  <meta name="robots" content="index, follow, noai, noimageai" />
+  <meta name="ClaudeBot" content="noindex, nofollow, noai" />
+  <meta name="anthropic-ai" content="noindex, nofollow, noai" />
+  ```
+
+For domain-root crawler controls (including the IETF AIPREF `__usage_ai-training` draft signal plus `ClaudeBot` / `Claude-SearchBot`), see [`robots.txt`](./robots.txt). For edge-level HTTP `TDM-Reservation: 1` headers and bot logging, grab the **CF Worker** template on the [interactive site](https://hwkims.github.io/mitna/#apply).
+
+## Repository Files
+
+| File | Purpose |
+| :--- | :--- |
+| [`LICENSE`](./LICENSE) | Full canonical legal text (`LicenseRef-MITNA-1.0`). |
+| [`index.html`](./index.html) | Bilingual (EN/KR) interactive generator, compliance checker, bot radar, and live TDM audit. |
+| [`robots.txt`](./robots.txt) | Domain-root template using `__usage_ai-training` + explicit Anthropic crawler rules (`Claude-User` / `Claude-Agent` left open). |
+| [`llms.txt`](./llms.txt) | Concise machine-readable guide for AI models and agents. |
+| [`banner.png`](./banner.png) | Repository hero artwork. |
+
+## Settlement & Donations
+
+For settling Section 2(d) damages or buying a coffee:
+
+| Network | Address |
+| :--- | :--- |
+| **ETH / EVM** (`ERC-20 / EVM`) | `0xC0355fF54a0e94eD97F254b228c6d0124640879D` |
+| **BTC** (`Native SegWit / Bech32`) | `bc1qfjmlq76gza50uzc82h5gavze94dpjfzj95mtsm` |
+| **SOL** (`Solana / SPL`) | `91A6V4YwBQ3N9M12o3Vz5kBbqZo3NPFhZkMPKtrvM9sg` |
+| **TRX** (`TRON / TRC-20`) | `TKkN4FTddvnFDFKNx6dK8xjjM9EEor1Ff6` |
+
+## Important Notes & Disclaimers
+
+- **Source-Available, Not OSI Open Source:** Excluding a specific organization conflicts with OSD §5, so GitHub classifies this repository as a custom / `Other` license rather than standard MIT.
+- **Machine-Readable Opt-Out:** Place `robots.txt` at your **domain root** (e.g., `username.github.io/robots.txt`) for crawlers to honor it; files inside repository subpaths are ignored. The `__usage_ai-training` token only expresses training preference, so keep explicit `ClaudeBot` / `Claude-SearchBot` rules alongside it.
+- **Not Legal Advice:** MITNA-1.0 is provided as-is without warranty or legal representation. Liquidated damages clauses may be reduced or invalidated depending on jurisdiction; consult qualified counsel before relying on formal enforcement.
 
 ---
 
-## 소개
-
-`mitna`의 웹 페이지, 문서, 검색 크롤링 설정 파일을 관리하는 저장소입니다.
-
-> **안내:** 프로젝트가 해결하는 문제, 대상 사용자, 핵심 기능 3~4줄을 이 섹션에 직접 채워 넣으면 검색 노출과 스타 전환에 훨씬 유리합니다.
-
-## 바로가기
-
-- **라이브 페이지:** https://hwkims.github.io/mitna/
-- **저장소:** https://github.com/hwkims/mitna
-- **사이트맵:** https://hwkims.github.io/mitna/sitemap.xml
-- **robots.txt:** https://hwkims.github.io/mitna/robots.txt
-- **llms.txt:** https://hwkims.github.io/mitna/llms.txt
-
-## 주요 구성
-
-| 파일 | 역할 |
-| --- | --- |
-| `index.html` | GitHub Pages 메인 랜딩 페이지 (다크·라이트 테마, Open Graph, JSON-LD, 복사 버튼 포함) |
-| `README.md` | GitHub 저장소 메인 소개 및 안내 문서 |
-| `banner.png` | 저장소 및 Open Graph(`og:image`) 대표 배너 이미지 |
-| `sitemap.xml` | Google Search Console·네이버 서치어드바이저 제출용 정적 사이트맵 |
-| `robots.txt` | 검색엔진 크롤러 허용 규칙 및 `sitemap.xml` 경로 안내 |
-| `llms.txt` | 언어 모델·에이전트용 마크다운 요약 인덱스 |
-| `LICENSE` | 라이선스 고지 파일 (MIT License) |
-
-## 배포 및 운영 체크리스트
-
-1. `index.html` 상단 `[수정 포인트 1~3]` 주석을 찾아 제목, 설명, 핵심 기능 문구를 실제 내용으로 수정합니다.
-2. GitHub 저장소 **About(톱니바퀴)** 에서 Description, Website(`https://hwkims.github.io/mitna/`), Topics 태그를 등록합니다.
-3. **Settings → General → Social preview** 에 `banner.png`를 업로드합니다.
-4. `https://hwkims.github.io/mitna/sitemap.xml`이 정상으로 열리는지 확인한 뒤 Google Search Console과 네이버 서치어드바이저에 등록합니다.
-5. `index.html` 주석의 `google-site-verification` / `naver-site-verification` 메타 태그를 채워 소유 확인을 마칩니다.
-
-## 로컬 확인
-
-```bash
-git clone https://github.com/hwkims/mitna.git
-cd mitna
-# 브라우저에서 index.html 열기 또는 간단한 로컬 서버 실행
-python3 -m http.server 8000
-```
-
-## 기여 및 문의
-
-오타 수정, 기능 제안, 버그 제보는 [Issues](https://github.com/hwkims/mitna/issues) 또는 Pull Request로 남겨주세요.
-
-## 라이선스
-
-이 저장소는 [MIT License](./LICENSE)를 따릅니다. (다른 오픈소스 코드·이미지를 함께 포함할 경우 해당 원저작자의 저작권 고지를 유지하세요.)
+<p align="center">
+  SPDX: <code>LicenseRef-MITNA-1.0</code> · Copyright (c) 2027 hwkims
+</p>
