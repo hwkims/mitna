@@ -1,0 +1,31 @@
+# SPDX-License-Identifier: LicenseRef-MITNA-2.0
+# Copyright (c) 2027 hwkims — https://hwkims.github.io/mitna/LICENSE
+name: MITNA-2.0 Verify & Test
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run MITNA Integrity & SEO Verifier
+        run: python3 tools/mitna.py verify
+      - name: Run Firewall Unit Tests & Generate Check
+        run: |
+          python3 -m unittest discover -s firewall -v
+          python3 firewall/generate.py --profile all --out /tmp/mitna-fw-check
+      - name: Syntax Check JS Edge & MCP Modules
+        run: |
+          node --check edge/mitna-edge.js
+          node --check edge/audit.js
+          node --check mcp/guard.js

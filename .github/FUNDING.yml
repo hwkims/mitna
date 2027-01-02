@@ -1,21 +1,5 @@
-# MITNA (.github/FUNDING.yml)
-# Docs: https://docs.github.com/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository
-
-# External funding / donation link shown in the repository "Sponsor" button
-# (Points to the #wallets section in index.html; up to 4 http/https URLs)
+# SPDX-License-Identifier: LicenseRef-MITNA-2.0
+# Copyright (c) 2027 hwkims — https://hwkims.github.io/mitna/LICENSE
+# MITNA-2.0 GitHub Sponsor Configuration
 custom: ["https://hwkims.github.io/mitna/#wallets"]
-
-# Uncomment below once GitHub Sponsors onboarding is complete (South Korea is supported)
 # github: [hwkims]
-
-# Other supported platforms (uncomment and fill in as needed; 1 entry per platform)
-# patreon: # single Patreon username
-# open_collective: # single Open Collective username
-# ko_fi: # single Ko-fi username
-# tidelift: # PLATFORM-NAME/PACKAGE-NAME
-# community_bridge: # single LFX Mentorship project name
-# liberapay: # single Liberapay username
-# issuehunt: # single IssueHunt username
-# polar: # single Polar username
-# buy_me_a_coffee: # single Buy Me a Coffee username
-# thanks_dev: # u/gh/USERNAME

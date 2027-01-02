@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: LicenseRef-MITNA-2.0
+# Copyright (c) 2027 hwkims — https://hwkims.github.io/mitna/LICENSE
+name: "MITNA-2.0 Guard"
+description: "Verify MITNA-2.0 license, SEO-safe AI opt-out signals, and CMI headers in CI."
+inputs:
+  strict:
+    description: "Fail if SPDX/CMI header is missing on tracked source files"
+    required: false
+    default: "false"
+runs:
+  using: "composite"
+  steps:
+    - name: Verify MITNA-2.0 Compliance
+      shell: bash
+      run: |
+        python3 "${{ github.action_path }}/../../../tools/mitna.py" verify
+        if [ "${{ inputs.strict }}" = "true" ]; then
+          python3 "${{ github.action_path }}/../../../tools/mitna.py" stamp --check .
+        fi
