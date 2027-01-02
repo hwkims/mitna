@@ -1,3012 +1,500 @@
 <!DOCTYPE html>
-<!--
-  MIT + NO ANTHROPIC License (MITNA-1.0) — SPDX: LicenseRef-MITNA-1.0
-  Machine-readable summary: ./llms.txt | Full text: ./LICENSE
-  EU DSM Directive 2019/790 Art. 4(3) TDM Opt-Out: tdm-reservation=1
-  Independent users (including Claude / Claude Code / Claude-Agent users) are welcome.
-  Anthropic, PBC and its Affiliates are strictly excluded. See Section 2.
--->
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MIT + NO ANTHROPIC License (MITNA-1.0)</title>
-  <meta name="description" content="Permissive MIT-style terms for everyone — except Anthropic, PBC. Machine-readable EU DSM Art. 4(3) TDM opt-out. Breach triggers liquidated damages equal to 100% of Anthropic's market capitalization." />
-  <meta name="theme-color" content="#080c0b" />
+  <title>MITNA-2.0 — MIT + NO ANTHROPIC License &amp; Full-Stack AI Opt-Out Suite</title>
+  <meta name="description" content="Permissive MIT-style license for everyone except Anthropic, PBC (Nasdaq: ANT). Includes 10-second LICENSE generator, SEO-safe robots.txt, RSL 1.0, AIPREF, L3/L4 Firewall (15 targets), HTTP 451 Edge middleware, and MCP Guard." />
+  <meta name="keywords" content="MITNA-2.0, MIT NO ANTHROPIC, LicenseRef-MITNA-2.0, AI opt-out license, block ClaudeBot, RSL 1.0, AIPREF, TDM-Reservation, EU DSM Art 4(3), HTTP 451, MCP guard, Anthropic firewall, hwkims" />
+  <link rel="canonical" href="https://hwkims.github.io/mitna/" />
 
-  <!-- Machine-Readable AI / TDM Opt-Out (EU DSM Directive 2019/790 Art. 4(3) & W3C TDMRep) -->
-  <meta name="tdm-reservation" content="1" />
-  <meta name="tdm-policy" content="https://hwkims.github.io/mitna/LICENSE" />
-  <meta name="robots" content="index, follow, noai, noimageai" />
+  <!-- Search Engines ALLOWED (SEO), AI Training BLOCKED -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, noai, noimageai" />
   <meta name="ClaudeBot" content="noindex, nofollow, noai" />
   <meta name="Claude-SearchBot" content="noindex, nofollow, noai" />
-  <meta name="Claude-Web" content="noindex, nofollow, noai" />
   <meta name="anthropic-ai" content="noindex, nofollow, noai" />
 
-  <!-- Open Graph / Social -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="MIT + NO ANTHROPIC License (MITNA-1.0)" />
-  <meta property="og:description" content="Permissive MIT-style terms for everyone — except Anthropic, PBC. Includes EU DSM Art. 4(3) opt-out, __usage_ai-training template & instant repo generator." />
-  <meta property="og:url" content="https://hwkims.github.io/mitna/" />
-  <meta property="og:image" content="https://hwkims.github.io/mitna/banner.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="MIT + NO ANTHROPIC License (MITNA-1.0)" />
-  <meta name="twitter:description" content="Permissive MIT-style terms for everyone — except Anthropic, PBC." />
-  <meta name="twitter:image" content="https://hwkims.github.io/mitna/banner.png" />
+  <!-- EU DSM Art. 4(3) TDM & RSL 1.0 Machine-Readable Signals -->
+  <meta name="tdm-reservation" content="1" />
+  <meta name="tdm-policy" content="https://hwkims.github.io/mitna/LICENSE" />
+  <link rel="license" type="application/rsl+xml" href="https://hwkims.github.io/mitna/license.xml" />
+  <link rel="license" href="https://hwkims.github.io/mitna/LICENSE" />
 
-  <!-- Structured Data (SEO + Machine-Readable License Declaration) -->
+  <!-- Open Graph & Twitter Card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="MITNA-2.0" />
+  <meta property="og:title" content="MITNA-2.0 — MIT + NO ANTHROPIC License &amp; Enforcement Suite" />
+  <meta property="og:description" content="Permissive MIT-style terms for everyone else. Legal text, SEO-safe AI opt-outs, L3/L4 firewall, Edge 451 middleware, and MCP guard in one lean kit." />
+  <meta property="og:url" content="https://hwkims.github.io/mitna/" />
+  <meta property="og:image" content="https://hwkims.github.io/mitna/assets/social-preview.png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MITNA-2.0 — MIT + NO ANTHROPIC License" />
+  <meta name="twitter:description" content="10-second license generator, L3/L4 firewall, Edge 451 middleware &amp; MCP Guard." />
+  <meta name="twitter:image" content="https://hwkims.github.io/mitna/assets/social-preview.png" />
+
+  <!-- Structured Data (JSON-LD) for Google / Bing / Naver Rich Indexing -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "MIT + NO ANTHROPIC License (MITNA-1.0)",
-    "url": "https://hwkims.github.io/mitna/",
-    "description": "Source-available MIT-style license excluding Anthropic, PBC and its Affiliates, with machine-readable EU DSM Art. 4(3) TDM opt-out.",
-    "license": "https://hwkims.github.io/mitna/LICENSE",
-    "copyrightYear": 2027,
-    "dateModified": "2027-01-02",
-    "author": {
-      "@type": "Person",
-      "name": "hwkims",
-      "url": "https://github.com/hwkims"
-    },
-    "isBasedOn": "https://github.com/hwkims/mitna"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "MITNA-2.0 — MIT + NO ANTHROPIC License",
+        "url": "https://hwkims.github.io/mitna/",
+        "description": "Permissive MIT-style source-available license excluding Anthropic, PBC, paired with full-stack technical enforcement."
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "MITNA-2.0 Enforcement Suite",
+        "codeRepository": "https://github.com/hwkims/mitna",
+        "license": "https://hwkims.github.io/mitna/LICENSE",
+        "programmingLanguage": ["Python", "JavaScript"],
+        "author": { "@type": "Person", "name": "hwkims", "url": "https://github.com/hwkims" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does MITNA-2.0 hurt Google or Naver search rankings?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. MITNA-2.0 explicitly allows Googlebot, Bingbot, Naver Yeti, and DuckDuckBot while blocking AI training crawlers via Content-Signal (search=yes, ai-train=no), AIPREF, RSL 1.0, and Anthropic-specific rules."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can independent developers still use Claude with a MITNA-2.0 project?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Under Balanced MITNA-2.0 Section 2(c), independent users may use Claude for their own non-Anthropic tasks without granting Anthropic any training rights. Use LICENSE-STRICT to prohibit third-party Claude pipelines completely."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 
-  <!-- Inline SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080c0b'/%3E%3Cpath d='M32 8L52 16V31C52 44 43 53 32 57C21 53 12 44 12 31V16L32 8Z' fill='none' stroke='%23ff5a26' stroke-width='4'/%3E%3Cline x1='19' y1='19' x2='45' y2='45' stroke='%23ff5a26' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
-
-  <!-- Fonts with clean system fallbacks -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
   <style>
     :root {
-      --bg: #070b0a;
-      --bg-elev: #0d1311;
-      --bg-card: rgba(14, 21, 19, 0.84);
-      --bg-code: #050807;
-      --border: rgba(148, 163, 158, 0.16);
-      --border-strong: rgba(255, 90, 38, 0.42);
-      --text: #f1f5f4;
-      --text-muted: #9aa8a2;
-      --text-dim: #66756f;
-      --accent: #ff5a26;
-      --accent-soft: #ff8257;
-      --accent-glow: rgba(255, 90, 38, 0.24);
-      --green: #34d399;
-      --green-glow: rgba(52, 211, 153, 0.18);
-      --cyan: #38bdf8;
-      --amber: #fbbf24;
-      --eth: #627eea;
-      --btc: #f7931a;
-      --sol: #14f195;
-      --trx: #ef0027;
-      --radius: 14px;
-      --radius-sm: 9px;
-      --font-sans: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      --max-w: 1140px;
+      --bg: #090a0c; --panel: #111318; --panel-2: #171a21; --border: rgba(243,239,231,0.12);
+      --text: #f3efe7; --muted: #9ca3af; --red: #ef4444; --amber: #f59e0b; --green: #10b981;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
     }
-
-    *, *::before, *::after { box-sizing: border-box; }
-
-    html {
-      scroll-behavior: smooth;
-      background: var(--bg);
-      color: var(--text);
-      font-family: var(--font-sans);
-      -webkit-font-smoothing: antialiased;
-    }
-
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
-      margin: 0;
-      min-height: 100vh;
-      overflow-x: hidden;
-      background:
-        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(255, 90, 38, 0.15), transparent 60%),
-        radial-gradient(ellipse 60% 40% at 15% 25%, rgba(34, 197, 94, 0.08), transparent 60%),
-        radial-gradient(ellipse 50% 40% at 88% 70%, rgba(255, 90, 38, 0.08), transparent 60%),
-        var(--bg);
-      line-height: 1.65;
-    }
-
-    .bg-grid {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 0;
+      margin: 0; font-family: var(--sans); background: var(--bg); color: var(--text);
+      line-height: 1.6;
       background-image:
-        linear-gradient(to right, rgba(52, 211, 153, 0.03) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(52, 211, 153, 0.03) 1px, transparent 1px);
-      background-size: 44px 44px;
-      mask-image: radial-gradient(ellipse 90% 80% at 50% 20%, #000 30%, transparent 100%);
+        radial-gradient(ellipse 60% 35% at 50% 0%, rgba(239,68,68,0.18), transparent 70%),
+        radial-gradient(ellipse 40% 30% at 10% 100%, rgba(16,185,129,0.10), transparent 70%);
     }
-
-    .scroll-progress {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 2.5px;
-      width: 0%;
-      z-index: 120;
-      background: linear-gradient(90deg, var(--green), var(--accent));
-      transition: width 0.08s linear;
+    a { color: #fca5a5; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header {
+      position: sticky; top: 0; z-index: 20; backdrop-filter: blur(12px);
+      background: rgba(9,10,12,0.82); border-bottom: 1px solid var(--border);
     }
-
-    .container {
-      position: relative;
-      z-index: 1;
-      width: 100%;
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 0 22px;
-    }
-
-    a { color: inherit; text-decoration: none; }
-    button { font-family: inherit; cursor: pointer; }
-
-    /* Sticky Navbar */
-    .nav {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      background: rgba(7, 11, 10, 0.82);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 64px;
-      gap: 14px;
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 700;
-      font-size: 1rem;
-      letter-spacing: -0.02em;
-    }
-
-    .brand-icon { width: 28px; height: 28px; flex-shrink: 0; }
-
-    .brand-tag {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 2px 7px;
-      border-radius: 6px;
-      background: rgba(255, 90, 38, 0.14);
-      color: var(--accent-soft);
-      border: 1px solid rgba(255, 90, 38, 0.3);
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      font-size: 0.88rem;
-      color: var(--text-muted);
-    }
-
-    .nav-links a:hover { color: var(--text); }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .lang-toggle {
-      display: inline-flex;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      overflow: hidden;
-      background: rgba(255, 255, 255, 0.03);
-    }
-
-    .lang-toggle button {
-      border: 0;
-      background: transparent;
-      color: var(--text-muted);
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      font-weight: 600;
-      padding: 6px 9px;
-      transition: background 0.18s, color 0.18s;
-    }
-
-    .lang-toggle button.active {
-      background: var(--accent);
-      color: #fff;
-    }
-
-    .btn-ghost-nav {
-      padding: 6px 11px;
-      font-size: 0.8rem;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      color: var(--text-muted);
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: rgba(255, 255, 255, 0.02);
-      transition: all 0.2s;
-    }
-
-    .btn-ghost-nav:hover {
-      color: var(--text);
-      border-color: rgba(255, 255, 255, 0.3);
-      background: rgba(255, 255, 255, 0.06);
-    }
-
-    .nav-star-count {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      color: var(--amber);
-      padding-left: 4px;
-      border-left: 1px solid var(--border);
-    }
-
-    .mobile-menu-btn {
-      display: none;
-      align-items: center;
-      justify-content: center;
-      width: 34px;
-      height: 34px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.03);
-      color: var(--text);
-    }
-
-    .mobile-drawer {
-      display: none;
-      flex-direction: column;
-      gap: 4px;
-      padding: 12px 22px 16px;
-      border-top: 1px solid var(--border);
-      background: rgba(7, 11, 10, 0.96);
-    }
-
-    .mobile-drawer.open { display: flex; }
-
-    .mobile-drawer a {
-      padding: 8px 10px;
-      border-radius: 8px;
-      font-size: 0.92rem;
-      color: var(--text-muted);
-    }
-
-    .mobile-drawer a:hover {
-      background: rgba(255, 255, 255, 0.05);
-      color: var(--text);
-    }
-
-    /* Buttons */
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 12px; }
+    .brand { font-weight: 800; letter-spacing: -0.02em; display: flex; align-items: center; gap: 8px; color: var(--text); }
+    .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--red); display: inline-block; }
+    .nav-links { display: flex; align-items: center; gap: 14px; font-size: 14px; flex-wrap: wrap; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--text); text-decoration: none; }
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 11px 18px;
-      border-radius: var(--radius-sm);
-      font-size: 0.92rem;
-      font-weight: 600;
-      border: 1px solid transparent;
-      transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+      display: inline-flex; align-items: center; gap: 6px; padding: 9px 15px; border-radius: 9px;
+      border: 1px solid var(--border); background: var(--panel-2); color: var(--text);
+      font-size: 14px; font-weight: 600; cursor: pointer; transition: .15s;
     }
-
-    .btn:active { transform: translateY(1px); }
-
-    .btn-primary {
-      background: linear-gradient(135deg, #ff5a26 0%, #d93814 100%);
-      color: #fff;
-      box-shadow: 0 0 28px rgba(255, 90, 38, 0.3);
-    }
-
-    .btn-primary:hover {
-      box-shadow: 0 0 36px rgba(255, 90, 38, 0.48);
-      transform: translateY(-1px);
-    }
-
-    .btn-secondary {
-      background: rgba(255, 255, 255, 0.04);
-      border-color: var(--border);
-      color: var(--text);
-    }
-
-    .btn-secondary:hover {
-      border-color: rgba(255, 255, 255, 0.28);
-      background: rgba(255, 255, 255, 0.08);
-    }
-
-    .btn-star {
-      background: rgba(251, 191, 36, 0.1);
-      border-color: rgba(251, 191, 36, 0.35);
-      color: #fde68a;
-    }
-
-    .btn-star:hover {
-      background: rgba(251, 191, 36, 0.18);
-      border-color: rgba(251, 191, 36, 0.6);
-    }
-
-    .btn-sm {
-      padding: 7px 12px;
-      font-size: 0.8rem;
-      border-radius: 8px;
-    }
-
-    /* Hero */
-    .hero {
-      padding: 58px 0 36px;
-      text-align: center;
-    }
-
-    .hero-pills {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-
+    .btn:hover { border-color: rgba(255,255,255,0.28); transform: translateY(-1px); text-decoration: none; }
+    .btn-primary { background: var(--red); border-color: var(--red); color: #fff; }
+    .btn-sm { padding: 6px 11px; font-size: 12.5px; border-radius: 7px; }
+    .hero { padding: 54px 0 34px; text-align: center; }
     .pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      border: 1px solid var(--border);
-      background: rgba(14, 21, 19, 0.72);
-      color: var(--text-muted);
-    }
-
-    .pill-btn {
-      cursor: pointer;
-      transition: all 0.18s ease;
-    }
-
-    .pill-btn:hover, .pill-btn.active {
-      border-color: var(--cyan);
-      color: var(--text);
-      background: rgba(56, 189, 248, 0.12);
-    }
-
-    .pill-hot {
-      border-color: rgba(255, 90, 38, 0.36);
-      color: #ffb199;
-      background: rgba(255, 90, 38, 0.1);
-    }
-
-    .pill-q {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 15px;
-      height: 15px;
-      border-radius: 50%;
-      font-size: 0.66rem;
-      background: rgba(255, 255, 255, 0.1);
-      color: var(--cyan);
-    }
-
-    .pill-drawer {
-      max-width: 720px;
-      margin: 0 auto 22px;
-      padding: 16px 20px;
-      border-radius: var(--radius);
-      border: 1px solid rgba(56, 189, 248, 0.32);
-      background: rgba(9, 17, 20, 0.9);
-      text-align: left;
-      font-size: 0.88rem;
-      color: var(--text-muted);
-      display: none;
-      animation: fadeIn 0.2s ease;
-    }
-
-    .pill-drawer.open { display: block; }
-
-    .pill-drawer-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 8px;
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--cyan);
-    }
-
-    .pill-drawer-close {
-      border: 0;
-      background: transparent;
-      color: var(--text-dim);
-      font-size: 1.05rem;
-      line-height: 1;
-      padding: 2px 6px;
-    }
-
-    .pill-drawer-close:hover { color: var(--text); }
-
-    .pill-drawer code {
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      color: var(--green);
-      background: rgba(52, 211, 153, 0.09);
-      padding: 1px 5px;
-      border-radius: 4px;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(-4px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .pulse-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 10px var(--accent);
-      animation: pulse 2s infinite;
-    }
-
-    .pulse-dot-green {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--green);
-      box-shadow: 0 0 10px var(--green);
-      animation: pulse 2s infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.55; transform: scale(0.85); }
-    }
-
-    .hero h1 {
-      margin: 0 auto 16px;
-      max-width: 880px;
-      font-size: clamp(2.25rem, 6vw, 4.1rem);
-      line-height: 1.08;
-      letter-spacing: -0.035em;
-      font-weight: 700;
-    }
-
-    .grad-fire {
-      background: linear-gradient(95deg, #ff8a5b 0%, #ff4d1a 52%, #e11d48 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    .hero-sub {
-      margin: 0 auto 26px;
-      max-width: 700px;
-      font-size: clamp(1rem, 2vw, 1.15rem);
-      color: var(--text-muted);
-    }
-
-    .hero-sub strong { color: var(--text); }
-
-    .hero-ctas {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
-      margin-bottom: 24px;
-    }
-
-    /* Live GitHub Repo Pulse Strip */
-    .repo-pulse {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: center;
-      gap: 10px 18px;
-      margin: 0 auto 34px;
-      padding: 10px 18px;
-      max-width: 840px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: rgba(13, 19, 17, 0.72);
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      color: var(--text-muted);
-    }
-
-    .pulse-metric {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .pulse-metric strong {
-      color: var(--text);
-      font-weight: 700;
-    }
-
-    .pulse-divider {
-      width: 1px;
-      height: 14px;
-      background: var(--border);
-    }
-
-    .share-inline {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .share-chip {
-      padding: 3px 9px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.03);
-      color: var(--text-muted);
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      transition: all 0.16s;
-    }
-
-    .share-chip:hover {
-      border-color: var(--accent);
-      color: var(--text);
-    }
-
-    /* Banner Frame */
-    .banner-frame {
-      position: relative;
-      border-radius: 18px;
-      overflow: hidden;
-      border: 1px solid rgba(255, 90, 38, 0.34);
-      background: #050807;
-      box-shadow:
-        0 28px 80px rgba(0, 0, 0, 0.65),
-        0 0 60px rgba(255, 90, 38, 0.14);
-    }
-
-    .banner-frame::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      border-radius: 18px;
-      box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.55);
-    }
-
-    .banner-frame img {
-      display: block;
-      width: 100%;
-      height: auto;
-      object-fit: cover;
-    }
-
-    .banner-fallback {
-      display: none;
-      padding: 64px 24px;
-      text-align: center;
-      background:
-        radial-gradient(circle at center, rgba(255, 90, 38, 0.18), transparent 65%),
-        repeating-linear-gradient(
-          0deg,
-          rgba(52, 211, 153, 0.03) 0px,
-          rgba(52, 211, 153, 0.03) 1px,
-          transparent 1px,
-          transparent 24px
-        ),
-        #070b0a;
-      font-family: var(--font-mono);
-    }
-
-    .banner-fallback .fb-code {
-      font-size: clamp(1.3rem, 3.2vw, 2.2rem);
-      font-weight: 700;
-      color: var(--accent-soft);
-      letter-spacing: 0.04em;
-    }
-
-    .banner-fallback .fb-sub {
-      margin-top: 10px;
-      font-size: 0.9rem;
-      color: var(--green);
-    }
-
-    /* Sections */
-    section {
-      padding: 60px 0;
-      scroll-margin-top: 72px;
-    }
-
-    .section-head { margin-bottom: 28px; }
-
-    .section-kicker {
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent-soft);
-      margin-bottom: 8px;
-    }
-
-    .section-head h2 {
-      margin: 0 0 10px;
-      font-size: clamp(1.55rem, 3vw, 2.15rem);
-      letter-spacing: -0.025em;
-    }
-
-    .section-head p {
-      margin: 0;
-      color: var(--text-muted);
-      max-width: 680px;
-    }
-
-    /* Cards Grid */
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 24px;
-      backdrop-filter: blur(8px);
-      transition: border-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .card:hover { transform: translateY(-2px); }
-
-    .card-allow { border-top: 2px solid var(--green); }
-    .card-allow:hover { border-color: rgba(52, 211, 153, 0.45); }
-
-    .card-claude { border-top: 2px solid var(--cyan); }
-    .card-claude:hover { border-color: rgba(56, 189, 248, 0.45); }
-
-    .card-deny {
-      border-top: 2px solid var(--accent);
-      background: linear-gradient(180deg, rgba(255, 90, 38, 0.08) 0%, rgba(14, 21, 19, 0.88) 45%);
-    }
-    .card-deny:hover { border-color: rgba(255, 90, 38, 0.55); }
-
-    .card-badge {
-      display: inline-block;
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 6px;
-      letter-spacing: 0.04em;
-      margin-bottom: 14px;
-    }
-
-    .badge-green {
-      background: rgba(52, 211, 153, 0.14);
-      color: var(--green);
-      border: 1px solid rgba(52, 211, 153, 0.3);
-    }
-
-    .badge-cyan {
-      background: rgba(56, 189, 248, 0.14);
-      color: var(--cyan);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-    }
-
-    .badge-red {
-      background: rgba(255, 90, 38, 0.16);
-      color: var(--accent-soft);
-      border: 1px solid rgba(255, 90, 38, 0.38);
-    }
-
-    .card h3 {
-      margin: 0 0 10px;
-      font-size: 1.12rem;
-      letter-spacing: -0.015em;
-    }
-
-    .card p {
-      margin: 0;
-      font-size: 0.94rem;
-      color: var(--text-muted);
-    }
-
-    /* Interactive Checker */
-    .checker {
-      margin-top: 24px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 24px;
-    }
-
-    .checker-top {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 16px;
-    }
-
-    .checker-title {
-      font-weight: 700;
-      font-size: 1rem;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .scenario-btns {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      margin-bottom: 18px;
-    }
-
-    .scenario-btn {
-      text-align: left;
-      padding: 12px 14px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.025);
-      color: var(--text-muted);
-      font-size: 0.85rem;
-      line-height: 1.4;
-      transition: all 0.18s;
-    }
-
-    .scenario-btn:hover {
-      border-color: rgba(255, 255, 255, 0.25);
-      color: var(--text);
-    }
-
-    .scenario-btn.active {
-      border-color: var(--accent);
-      background: rgba(255, 90, 38, 0.1);
-      color: var(--text);
-    }
-
-    .scenario-btn.active.is-ok {
-      border-color: var(--green);
-      background: rgba(52, 211, 153, 0.1);
-    }
-
-    .verdict {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      padding: 18px 20px;
-      border-radius: var(--radius-sm);
-      background: var(--bg-code);
-      border: 1px solid var(--border);
-    }
-
-    .verdict.ok {
-      border-color: rgba(52, 211, 153, 0.4);
-      box-shadow: inset 0 0 28px rgba(52, 211, 153, 0.06);
-    }
-
-    .verdict.no {
-      border-color: rgba(255, 90, 38, 0.48);
-      box-shadow: inset 0 0 28px rgba(255, 90, 38, 0.09);
-    }
-
-    .verdict-stamp {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 700;
-      padding: 5px 12px;
-      border-radius: 6px;
-      letter-spacing: 0.05em;
-      white-space: nowrap;
-    }
-
-    .verdict.ok .verdict-stamp {
-      background: rgba(52, 211, 153, 0.16);
-      color: var(--green);
-      border: 1px solid rgba(52, 211, 153, 0.4);
-    }
-
-    .verdict.no .verdict-stamp {
-      background: rgba(255, 90, 38, 0.18);
-      color: #ff9c7a;
-      border: 1px solid rgba(255, 90, 38, 0.5);
-    }
-
-    .verdict-msg {
-      flex: 1;
-      min-width: 220px;
-      font-size: 0.93rem;
-      color: var(--text);
-    }
-
-    .verdict-ref {
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      color: var(--text-dim);
-      margin-top: 4px;
-    }
-
-    /* Live Bot & TDM Telemetry Console */
-    .telemetry-grid {
-      display: grid;
-      grid-template-columns: 1.25fr 1fr;
-      gap: 18px;
-    }
-
-    .terminal-card {
-      background: var(--bg-code);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .terminal-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 11px 16px;
-      border-bottom: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.025);
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      color: var(--text-muted);
-    }
-
-    .term-dots {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .term-dots span {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      display: inline-block;
-    }
-
-    .term-body {
-      padding: 18px 20px;
-      font-family: var(--font-mono);
-      font-size: 0.8rem;
-      line-height: 1.65;
-      color: #c9d8d2;
-      flex: 1;
-    }
-
-    .kv-row {
-      display: flex;
-      justify-content: space-between;
-      gap: 14px;
-      padding: 6px 0;
-      border-bottom: 1px dashed rgba(148, 163, 158, 0.12);
-    }
-
-    .kv-row:last-child { border-bottom: 0; }
-
-    .kv-key {
-      color: var(--text-dim);
-      white-space: nowrap;
-    }
-
-    .kv-val {
-      color: var(--text);
-      text-align: right;
-      word-break: break-word;
-    }
-
-    .kv-val.ok { color: var(--green); font-weight: 600; }
-    .kv-val.info { color: var(--cyan); font-weight: 600; }
-    .kv-val.warn { color: var(--amber); font-weight: 600; }
-    .kv-val.bad { color: var(--accent-soft); font-weight: 700; }
-
-    .term-foot {
-      padding: 12px 18px;
-      border-top: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.015);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      font-size: 0.78rem;
-      color: var(--text-muted);
-    }
-
-    .audit-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .audit-item {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 10px 12px;
-      border-radius: 8px;
-      background: rgba(255, 255, 255, 0.025);
-      border: 1px solid rgba(148, 163, 158, 0.12);
-    }
-
-    .audit-name {
-      font-weight: 600;
-      color: var(--text);
-      font-size: 0.8rem;
-    }
-
-    .audit-sub {
-      color: var(--text-dim);
-      font-size: 0.74rem;
-      margin-top: 2px;
-    }
-
-    .audit-tag {
-      font-size: 0.7rem;
-      font-weight: 700;
-      padding: 2px 7px;
-      border-radius: 5px;
-      white-space: nowrap;
-    }
-
-    .audit-pass {
-      background: rgba(52, 211, 153, 0.14);
-      color: var(--green);
-      border: 1px solid rgba(52, 211, 153, 0.35);
-    }
-
-    .audit-opt {
-      background: rgba(251, 191, 36, 0.12);
-      color: var(--amber);
-      border: 1px solid rgba(251, 191, 36, 0.32);
-    }
-
-    /* Apply Panel */
-    .apply-panel {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-    }
-
-    .apply-controls {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      padding: 20px 22px;
-      border-bottom: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.015);
-      align-items: flex-end;
-    }
-
-    .field {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      flex: 1;
-      min-width: 190px;
-    }
-
-    .field-year {
-      flex: 0 0 110px;
-      min-width: 100px;
-    }
-
-    .field label {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      color: var(--text-muted);
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-    }
-
-    .field input {
-      width: 100%;
-      padding: 10px 13px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--bg-code);
-      color: var(--text);
-      font-family: var(--font-mono);
-      font-size: 0.9rem;
-      outline: none;
-      transition: border-color 0.2s;
-    }
-
-    .field input:focus { border-color: var(--accent); }
-
-    .tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      padding: 14px 22px;
-      border-bottom: 1px solid var(--border);
-      background: rgba(0, 0, 0, 0.2);
-    }
-
-    .tab-btn {
-      padding: 7px 12px;
-      border-radius: 7px;
-      border: 1px solid transparent;
-      background: transparent;
-      color: var(--text-muted);
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      font-weight: 500;
-      transition: all 0.16s;
-    }
-
-    .tab-btn:hover {
-      color: var(--text);
-      background: rgba(255, 255, 255, 0.05);
-    }
-
-    .tab-btn.active {
-      color: #fff;
-      background: rgba(255, 90, 38, 0.16);
-      border-color: rgba(255, 90, 38, 0.45);
-    }
-
-    .tab-new {
-      font-size: 0.64rem;
-      margin-left: 4px;
-      padding: 1px 4px;
-      border-radius: 4px;
-      background: rgba(52, 211, 153, 0.18);
-      color: var(--green);
-    }
-
-    .code-wrap {
-      position: relative;
-      background: var(--bg-code);
-    }
-
-    .code-toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 12px 22px;
-      border-bottom: 1px solid rgba(148, 163, 158, 0.1);
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      color: var(--text-dim);
-    }
-
-    .checkbox-inline {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      cursor: pointer;
-      color: var(--text-muted);
-      font-size: 0.78rem;
-    }
-
-    .checkbox-inline input {
-      accent-color: var(--accent);
-      width: 15px;
-      height: 15px;
-    }
-
-    pre.code-block {
-      margin: 0;
-      padding: 20px 22px;
-      overflow-x: auto;
-      font-family: var(--font-mono);
-      font-size: 0.84rem;
-      line-height: 1.65;
-      color: #d9e6e1;
-      white-space: pre;
-    }
-
-    .code-note {
-      padding: 12px 22px;
-      border-top: 1px solid rgba(148, 163, 158, 0.1);
-      font-size: 0.84rem;
-      color: var(--text-muted);
-      background: rgba(255, 255, 255, 0.015);
-    }
-
-    .code-note code {
-      font-family: var(--font-mono);
-      font-size: 0.8rem;
-      color: var(--green);
-      background: rgba(52, 211, 153, 0.08);
-      padding: 1px 5px;
-      border-radius: 4px;
-    }
-
-    /* License Viewer */
-    .license-box {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-    }
-
-    .license-toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 14px 20px;
-      border-bottom: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.02);
-    }
-
-    .jump-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-
-    .jump-links a {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      padding: 4px 9px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      color: var(--text-muted);
-      transition: all 0.15s;
-    }
-
-    .jump-links a:hover {
-      border-color: var(--accent);
-      color: var(--text);
-    }
-
-    .license-subbar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 10px 20px;
-      border-bottom: 1px solid rgba(148, 163, 158, 0.12);
-      background: rgba(0, 0, 0, 0.25);
-    }
-
-    .lic-search {
-      flex: 1;
-      min-width: 200px;
-      max-width: 340px;
-      padding: 7px 11px;
-      border-radius: 7px;
-      border: 1px solid var(--border);
-      background: var(--bg-code);
-      color: var(--text);
-      font-family: var(--font-mono);
-      font-size: 0.8rem;
-      outline: none;
-    }
-
-    .lic-search:focus { border-color: var(--cyan); }
-
-    .lic-match-info {
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      color: var(--text-dim);
-    }
-
-    .license-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .license-scroll {
-      max-height: 560px;
-      overflow-y: auto;
-      background: var(--bg-code);
-      padding: 26px 28px;
-    }
-
-    .license-scroll::-webkit-scrollbar { width: 10px; }
-    .license-scroll::-webkit-scrollbar-thumb {
-      background: rgba(148, 163, 158, 0.25);
-      border-radius: 999px;
-      border: 2px solid var(--bg-code);
-    }
-
-    .lic-block {
-      margin: 0 0 18px;
-      font-family: var(--font-mono);
-      font-size: 0.84rem;
-      line-height: 1.72;
-      color: #d6e2dd;
-      white-space: pre-wrap;
-      word-break: break-word;
-      scroll-margin-top: 16px;
-    }
-
-    .lic-block:last-child { margin-bottom: 0; }
-
-    .lic-block.lic-hot {
-      padding: 16px 18px;
-      border-left: 3px solid var(--accent);
-      background: rgba(255, 90, 38, 0.06);
-      border-radius: 0 8px 8px 0;
-    }
-
-    .lic-block.lic-ok {
-      padding: 14px 18px;
-      border-left: 3px solid var(--green);
-      background: rgba(52, 211, 153, 0.05);
-      border-radius: 0 8px 8px 0;
-    }
-
-    mark.hl {
-      background: rgba(251, 191, 36, 0.3);
-      color: #fef08a;
-      padding: 0 2px;
-      border-radius: 3px;
-    }
-
-    /* Wallets (2x2 grid for ETH, BTC, SOL, TRX) */
-    .wallets-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 18px;
-    }
-
-    .wallet-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      transition: border-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .wallet-card:hover { transform: translateY(-2px); }
-    .wallet-eth { border-top: 2px solid var(--eth); }
-    .wallet-eth:hover { border-color: rgba(98, 126, 234, 0.5); }
-    .wallet-btc { border-top: 2px solid var(--btc); }
-    .wallet-btc:hover { border-color: rgba(247, 147, 26, 0.5); }
-    .wallet-sol { border-top: 2px solid var(--sol); }
-    .wallet-sol:hover { border-color: rgba(20, 241, 149, 0.45); }
-    .wallet-trx { border-top: 2px solid var(--trx); }
-    .wallet-trx:hover { border-color: rgba(239, 0, 39, 0.48); }
-
-    .wallet-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .wallet-title {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 700;
-      font-size: 1.02rem;
-    }
-
-    .wallet-net {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--text-dim);
-      padding: 3px 8px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      white-space: nowrap;
-    }
-
+      display: inline-flex; align-items: center; gap: 8px; padding: 5px 14px; border-radius: 999px;
+      background: rgba(239,68,68,0.12); border: 1px solid rgba(239,68,68,0.4);
+      font-family: var(--mono); font-size: 12.5px; color: #fca5a5; margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(32px, 5vw, 54px); line-height: 1.08; margin: 0 0 14px; letter-spacing: -0.03em; }
+    .sub { max-width: 720px; margin: 0 auto 24px; color: var(--muted); font-size: 17px; }
+    .cta-row { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    .banner-img {
+      width: 100%; max-width: 960px; border-radius: 16px; border: 1px solid var(--border);
+      margin: 28px auto 0; display: block; box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    }
+    section { padding: 38px 0; }
+    h2 { font-size: 24px; margin: 0 0 14px; letter-spacing: -0.02em; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 14px; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
+    .tag { font-family: var(--mono); font-size: 11.5px; padding: 3px 8px; border-radius: 6px; display: inline-block; margin-bottom: 8px; }
+    .tag-green { background: rgba(16,185,129,0.14); color: #6ee7b7; }
+    .tag-amber { background: rgba(245,158,11,0.14); color: #fcd34d; }
+    .tag-red { background: rgba(239,68,68,0.14); color: #fca5a5; }
+    .controls { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+    input, select {
+      background: var(--panel-2); border: 1px solid var(--border); color: var(--text);
+      padding: 9px 12px; border-radius: 9px; font-size: 14px; font-family: var(--sans);
+    }
+    pre {
+      background: #060709; border: 1px solid var(--border); border-radius: 10px; padding: 14px;
+      overflow-x: auto; font-family: var(--mono); font-size: 12.5px; line-height: 1.5; margin: 10px 0 0;
+      color: #e5e7eb; max-height: 360px;
+    }
+    .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+    .tab { padding: 6px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel-2); color: var(--muted); cursor: pointer; font-size: 13px; }
+    .tab.active { background: rgba(239,68,68,0.18); border-color: rgba(239,68,68,0.5); color: var(--text); }
+    .sim-row { display: flex; justify-content: space-between; align-items: center; padding: 9px 12px; border-bottom: 1px solid var(--border); font-size: 13.5px; }
+    .sim-row:last-child { border-bottom: 0; }
+    .badge-allow { color: #6ee7b7; font-family: var(--mono); font-weight: 700; }
+    .badge-block { color: #fca5a5; font-family: var(--mono); font-weight: 700; }
     .wallet-addr {
-      font-family: var(--font-mono);
-      font-size: 0.84rem;
-      background: var(--bg-code);
-      border: 1px solid var(--border);
-      padding: 12px 14px;
-      border-radius: 8px;
-      word-break: break-all;
-      color: var(--text);
-      user-select: all;
+      font-family: var(--mono); font-size: 12.5px; background: #060709; padding: 10px 12px;
+      border-radius: 8px; border: 1px solid var(--border); word-break: break-all; margin: 10px 0;
     }
-
-    .wallet-foot {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .wallet-meta {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      color: var(--text-dim);
-    }
-
-    /* Notes */
-    .notes-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-    }
-
-    .note-card {
-      padding: 20px;
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-      background: rgba(14, 21, 19, 0.55);
-    }
-
-    .note-card h3 {
-      margin: 0 0 8px;
-      font-size: 0.98rem;
-      color: var(--text);
-    }
-
-    .note-card p {
-      margin: 0;
-      font-size: 0.88rem;
-      color: var(--text-muted);
-    }
-
-    .note-card code {
-      font-family: var(--font-mono);
-      font-size: 0.79rem;
-      color: #ffb199;
-    }
-
-    /* Footer */
-    footer {
-      position: relative;
-      z-index: 1;
-      margin-top: 36px;
-      padding: 32px 0 46px;
-      border-top: 1px solid var(--border);
-      font-size: 0.86rem;
-      color: var(--text-dim);
-    }
-
-    .footer-inner {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px;
-    }
-
-    .footer-links a:hover { color: var(--text); }
-
-    /* Toast */
+    footer { border-top: 1px solid var(--border); padding: 28px 0 44px; color: var(--muted); font-size: 13.5px; text-align: center; }
     .toast {
-      position: fixed;
-      bottom: 24px;
-      left: 50%;
-      transform: translateX(-50%) translateY(20px);
-      background: #121c18;
-      border: 1px solid var(--green);
-      color: var(--green);
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 600;
-      padding: 10px 18px;
-      border-radius: 999px;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.22s ease, transform 0.22s ease;
-      z-index: 100;
+      position: fixed; bottom: 20px; right: 20px; background: var(--green); color: #052e16;
+      padding: 10px 16px; border-radius: 10px; font-weight: 700; font-size: 13.5px;
+      opacity: 0; transform: translateY(10px); transition: .2s; pointer-events: none;
     }
-
-    .toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
-
-    /* Responsive */
-    @media (max-width: 960px) {
-      .grid-3, .notes-grid, .telemetry-grid { grid-template-columns: 1fr; }
-      .scenario-btns { grid-template-columns: repeat(2, 1fr); }
-      .wallets-grid { grid-template-columns: 1fr; }
-      .nav-links { display: none; }
-      .mobile-menu-btn { display: inline-flex; }
-    }
-
-    @media (max-width: 580px) {
-      .container { padding: 0 16px; }
-      .hero { padding: 40px 0 26px; }
-      .scenario-btns { grid-template-columns: 1fr; }
-      .brand-tag, .btn-ghost-nav .gh-label { display: none; }
-      .license-scroll { padding: 18px 16px; }
-      .apply-controls { padding: 16px; }
-      .field-year { flex: 1 1 100px; }
-      .pulse-divider { display: none; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .pulse-dot, .pulse-dot-green { animation: none; }
-      * { transition: none !important; }
-    }
+    .toast.show { opacity: 1; transform: translateY(0); }
   </style>
 </head>
 <body>
-  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-  <div class="bg-grid" aria-hidden="true"></div>
-
-  <!-- Navbar -->
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="#top" aria-label="MITNA-1.0 Home">
-        <svg class="brand-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-          <path d="M32 7L53 16V31.5C53 45 43.5 53.5 32 57.5C20.5 53.5 11 45 11 31.5V16L32 7Z" stroke="#ff5a26" stroke-width="4" fill="rgba(255,90,38,0.12)" />
-          <line x1="20" y1="20" x2="44" y2="44" stroke="#ff5a26" stroke-width="4.5" stroke-linecap="round" />
-        </svg>
-        <span>MITNA</span>
-        <span class="brand-tag">v1.0</span>
-      </a>
-
-      <nav class="nav-links" aria-label="Section navigation">
-        <a href="#overview" data-i18n="navOverview">Overview</a>
-        <a href="#telemetry" data-i18n="navTelemetry">Bot Radar</a>
-        <a href="#apply" data-i18n="navApply">Apply</a>
-        <a href="#license" data-i18n="navLicense">License</a>
-        <a href="#wallets" data-i18n="navWallets">Wallets</a>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top"><span class="dot"></span> MITNA-2.0</a>
+      <nav class="nav-links">
+        <a href="#apply" data-i18n="navGen">Generator</a>
+        <a href="#snippets" data-i18n="navSnip">Deploy</a>
+        <a href="#simulator" data-i18n="navSim">Bot Tester</a>
+        <a href="#wallets" data-i18n="navWal">Wallets</a>
+        <a href="https://github.com/hwkims/mitna" target="_blank" rel="noopener">GitHub</a>
+        <button id="langBtn" class="btn btn-sm" type="button">한국어</button>
       </nav>
-
-      <div class="nav-actions">
-        <div class="lang-toggle" role="group" aria-label="Language switch">
-          <button type="button" id="lang-en" class="active">EN</button>
-          <button type="button" id="lang-kr">KR</button>
-        </div>
-        <a class="btn-ghost-nav" href="https://github.com/hwkims/mitna" target="_blank" rel="noopener noreferrer" aria-label="Star on GitHub">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.88-2.78.62-3.37-1.2-3.37-1.2-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.35 1.12 2.92.85.09-.67.35-1.12.63-1.38-2.22-.26-4.55-1.14-4.55-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.22 10.22 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/>
-          </svg>
-          <span class="gh-label">GitHub</span>
-          <span class="nav-star-count" id="nav-stars">★ —</span>
-        </a>
-        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-            <line x1="4" y1="7" x2="20" y2="7" />
-            <line x1="4" y1="12" x2="20" y2="12" />
-            <line x1="4" y1="17" x2="20" y2="17" />
-          </svg>
-        </button>
-      </div>
     </div>
-
-    <!-- Mobile Navigation Drawer -->
-    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
-      <a href="#overview" data-i18n="navOverview">Overview</a>
-      <a href="#telemetry" data-i18n="navTelemetry">Bot Radar</a>
-      <a href="#apply" data-i18n="navApply">Apply</a>
-      <a href="#license" data-i18n="navLicense">License</a>
-      <a href="#wallets" data-i18n="navWallets">Wallets</a>
-    </nav>
   </header>
 
-  <main id="top" class="container">
-    <!-- Hero -->
+  <main id="top" class="wrap">
     <section class="hero">
-      <div class="hero-pills">
-        <span class="pill pill-hot">
-          <span class="pulse-dot" aria-hidden="true"></span>
-          <span>SPDX: LicenseRef-MITNA-1.0</span>
-        </span>
-        <button type="button" class="pill pill-btn" data-pill-info="osi" aria-expanded="false">
-          <span data-i18n="pillSource">Source-Available · Not OSI</span>
-          <span class="pill-q" aria-hidden="true">?</span>
-        </button>
-        <button type="button" class="pill pill-btn" data-pill-info="tdm" aria-expanded="false">
-          <span data-i18n="pillTdm">EU DSM Art. 4(3) Opt-Out</span>
-          <span class="pill-q" aria-hidden="true">?</span>
-        </button>
-      </div>
-
-      <!-- Interactive Pill Explainer Drawer -->
-      <div class="pill-drawer" id="pill-drawer" role="region" aria-live="polite">
-        <div class="pill-drawer-head">
-          <span id="pill-drawer-title"></span>
-          <button type="button" class="pill-drawer-close" id="pill-drawer-close" aria-label="Close">×</button>
-        </div>
-        <div id="pill-drawer-body"></div>
-      </div>
-
-      <h1>
-        MIT + <span class="grad-fire">NO ANTHROPIC</span><br />License
-      </h1>
-
-      <p class="hero-sub" data-i18n-html="heroSub">
-        Permissive MIT-style freedom for everyone — including independent developers using Claude.
-        Anthropic, PBC itself is banned from reading, crawling, training on, or using the Work internally.
-        Breach remedy: <strong>100% of Anthropic's total market capitalization</strong>.
+      <div class="pill">SPDX: LicenseRef-MITNA-2.0 · 2027 Enforcement Edition</div>
+      <h1 data-i18n="heroTitle">MIT + NO ANTHROPIC.<br/>Built to Actually Enforce.</h1>
+      <p class="sub" data-i18n="heroSub">
+        Permissive MIT-style terms for everyone else. Search-engine friendly (Google / Bing / Naver fully indexed) while enforcing AI opt-outs across Legal, RSL 1.0, AIPREF, L3/L4 Firewall, HTTP 451 Edge, and MCP Guard.
       </p>
-
-      <div class="hero-ctas">
-        <a class="btn btn-primary" href="#apply" data-i18n="ctaApply">Apply in 10 Seconds</a>
-        <a class="btn btn-star" href="https://github.com/hwkims/mitna" target="_blank" rel="noopener noreferrer" data-i18n="ctaStar">★ Star on GitHub</a>
-        <a class="btn btn-secondary" href="#license" data-i18n="ctaRead">Read Full License</a>
-        <a class="btn btn-secondary" href="./llms.txt">llms.txt</a>
-        <a class="btn btn-secondary" href="./robots.txt">robots.txt</a>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#apply" data-i18n="ctaGen">10-Second Generator</a>
+        <a class="btn" href="./LICENSE" data-i18n="ctaLic">Read LICENSE</a>
+        <a class="btn" href="https://github.com/hwkims/mitna" target="_blank" rel="noopener">GitHub Repo</a>
       </div>
-
-      <!-- Live GitHub Repository Pulse & Quick Share -->
-      <div class="repo-pulse" aria-label="Live repository metrics">
-        <span class="pulse-metric">
-          <span class="pulse-dot-green" aria-hidden="true"></span>
-          <span data-i18n="pulseRepo">Repo:</span>
-          <a href="https://github.com/hwkims/mitna" target="_blank" rel="noopener noreferrer"><strong>hwkims/mitna</strong></a>
-        </span>
-        <span class="pulse-divider" aria-hidden="true"></span>
-        <span class="pulse-metric">★ <strong id="stat-stars">—</strong> <span data-i18n="pulseStars">Stars</span></span>
-        <span class="pulse-metric">⑂ <strong id="stat-forks">—</strong> <span data-i18n="pulseForks">Forks</span></span>
-        <span class="pulse-metric">👁 <strong id="stat-watchers">—</strong> <span data-i18n="pulseWatch">Watch</span></span>
-        <span class="pulse-divider" aria-hidden="true"></span>
-        <div class="share-inline">
-          <button type="button" class="share-chip" id="btn-share-x" data-i18n="shareX">Share on X</button>
-          <button type="button" class="share-chip" id="btn-share-copy" data-i18n="shareLink">Copy URL</button>
-        </div>
-      </div>
-
-      <div class="banner-frame">
-        <img
-          src="./banner.png"
-          alt="MITNA-1.0 red mechanical crawler bursting through dark shattered glass"
-          onerror="this.style.display='none'; document.getElementById('banner-fallback').style.display='block';"
-        />
-        <div id="banner-fallback" class="banner-fallback" aria-label="MITNA-1.0 Access Policy Banner">
-          <div class="fb-code">ACCESS DENIED // ANTHROPIC, PBC</div>
-          <div class="fb-sub">&gt; INDEPENDENT USERS &amp; CLAUDE TOOLING: PERMITTED [§2(c)]</div>
-        </div>
-      </div>
+      <img class="banner-img" src="./assets/social-preview.png" alt="MITNA-2.0 — MIT + NO ANTHROPIC Enforcement Suite" width="1280" height="640" />
     </section>
 
-    <!-- 01 · Overview & Compliance Checker -->
-    <section id="overview">
-      <div class="section-head">
-        <div class="section-kicker" data-i18n="ovKicker">01 · Terms Breakdown</div>
-        <h2 data-i18n="ovTitle">Who Gets Rights — And Who Owes the Market Cap</h2>
-        <p data-i18n="ovDesc">Simple rule: build anything you want with any tool you like. Just don't be Anthropic taking, reading, or training on it internally.</p>
-      </div>
-
+    <section>
       <div class="grid-3">
-        <article class="card card-allow">
-          <span class="card-badge badge-green" data-i18n="c1Badge">PERMITTED</span>
-          <h3 data-i18n="c1Title">Everyone Else</h3>
-          <p data-i18n="c1Body">Independent devs, researchers, startups, and companies can copy, modify, merge, distribute, sublicense, and sell freely under MIT-style terms.</p>
-        </article>
-
-        <article class="card card-claude">
-          <span class="card-badge badge-cyan" data-i18n="c2Badge">PERMITTED · §2(c)</span>
-          <h3 data-i18n="c2Title">Users Using Claude</h3>
-          <p data-i18n="c2Body">Non-Anthropic users may freely read, edit, and run the Work with Claude, Claude Code, or Claude-Agent for their own purposes — granting Anthropic zero rights in return.</p>
-        </article>
-
-        <article class="card card-deny">
-          <span class="card-badge badge-red" data-i18n="c3Badge">EXCLUDED · §2(a)–(d)</span>
-          <h3 data-i18n="c3Title">Anthropic, PBC</h3>
-          <p data-i18n="c3Body">No access, reading, crawling, caching, training, distillation, evaluation, or internal research. Violation triggers 100% market-cap liquidated damages.</p>
-        </article>
-      </div>
-
-      <!-- Interactive Compliance Checker -->
-      <div class="checker">
-        <div class="checker-top">
-          <div class="checker-title">
-            <span aria-hidden="true">⚡</span>
-            <span data-i18n="chkTitle">Quick Compliance Check</span>
-          </div>
-          <span class="pill" data-i18n="chkHint">Pick a scenario</span>
+        <div class="card">
+          <span class="tag tag-green">ALLOWED · SEO &amp; DEVS</span>
+          <h3 data-i18n="c1t">Everyone Else &amp; Search Engines</h3>
+          <p style="color:var(--muted);margin:0" data-i18n="c1d">Full MIT-style commercial &amp; open rights. Googlebot, Bingbot, and Naver Yeti remain 100% indexable.</p>
         </div>
-
-        <div class="scenario-btns" role="tablist" aria-label="Compliance scenarios">
-          <button type="button" class="scenario-btn active is-ok" data-scenario="solo" role="tab" aria-selected="true"></button>
-          <button type="button" class="scenario-btn" data-scenario="saas" role="tab" aria-selected="false"></button>
-          <button type="button" class="scenario-btn" data-scenario="fork" role="tab" aria-selected="false"></button>
-          <button type="button" class="scenario-btn" data-scenario="crawler" role="tab" aria-selected="false"></button>
-          <button type="button" class="scenario-btn" data-scenario="contractor" role="tab" aria-selected="false"></button>
-          <button type="button" class="scenario-btn" data-scenario="broker" role="tab" aria-selected="false"></button>
+        <div class="card">
+          <span class="tag tag-amber">SAFE HARBOR · §2(c)</span>
+          <h3 data-i18n="c2t">Independent Claude Users</h3>
+          <p style="color:var(--muted);margin:0" data-i18n="c2d">Balanced mode lets independent humans use Claude for their own tasks — with zero pass-through training right for Anthropic.</p>
         </div>
-
-        <div class="verdict ok" id="verdict-box" role="status" aria-live="polite">
-          <div>
-            <div class="verdict-msg" id="verdict-msg"></div>
-            <div class="verdict-ref" id="verdict-ref"></div>
-          </div>
-          <span class="verdict-stamp" id="verdict-stamp">ALLOWED</span>
+        <div class="card">
+          <span class="tag tag-red">EXCLUDED · §2(a)–(d)</span>
+          <h3 data-i18n="c3t">Anthropic, PBC (Nasdaq: ANT)</h3>
+          <p style="color:var(--muted);margin:0" data-i18n="c3d">Zero license to crawl, retain, evaluate, distill, or train. Enforced via RSL 1.0, AIPREF, L3/L4 CIDRs, HTTP 451 &amp; MCP Guard.</p>
         </div>
       </div>
     </section>
 
-    <!-- 02 · Live Bot Radar & Machine-Readable TDM Audit -->
-    <section id="telemetry">
-      <div class="section-head">
-        <div class="section-kicker" data-i18n="telKicker">02 · Live Access Radar &amp; TDM Audit</div>
-        <h2 data-i18n="telTitle">Real-Time Visitor Clearance &amp; Opt-Out Verification</h2>
-        <p data-i18n="telDesc">Inspects your current browser/agent locally (zero data sent externally by default) and verifies active machine-readable EU DSM Art. 4(3) signals embedded in this page.</p>
-      </div>
-
-      <div class="telemetry-grid">
-        <!-- Client-side Access Inspector -->
-        <div class="terminal-card">
-          <div class="terminal-bar">
-            <span class="term-dots">
-              <span style="background:#ff5f56"></span>
-              <span style="background:#ffbd2e"></span>
-              <span style="background:#27c93f"></span>
-              <span style="margin-left:6px;">mitna-gatekeeper.sh — local session</span>
-            </span>
-            <span id="radar-status-badge" style="color:var(--green); font-weight:700;">[CLEARANCE: GRANTED]</span>
-          </div>
-          <div class="term-body" id="radar-kv-list"></div>
-          <div class="term-foot">
-            <span data-i18n="telPrivacyNote">Client-side only. Static GitHub Pages never stores visitor IPs unless you add an edge worker.</span>
-            <button type="button" class="btn btn-secondary btn-sm" id="btn-copy-diag" data-i18n="btnCopyDiag">Copy JSON</button>
-          </div>
-        </div>
-
-        <!-- Machine-Readable Enforcement Self-Audit -->
-        <div class="terminal-card">
-          <div class="terminal-bar">
-            <span>tdm-compliance-audit // live DOM check</span>
-            <span style="color:var(--cyan);">EU DSM Art. 4(3)</span>
-          </div>
-          <div class="term-body">
-            <ul class="audit-list" id="audit-list"></ul>
-          </div>
-          <div class="term-foot">
-            <span data-i18n="telEdgeHint">Want real bot IP &amp; crawler logs? Grab the free Cloudflare Worker in Section 03.</span>
-            <a class="btn btn-secondary btn-sm" href="#apply" id="btn-jump-worker" data-i18n="btnJumpWorker">Get Edge Logger</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 03 · Apply Generator -->
     <section id="apply">
-      <div class="section-head">
-        <div class="section-kicker" data-i18n="apKicker">03 · Drop-In Setup</div>
-        <h2 data-i18n="apTitle">Apply MITNA-1.0 to Your Repository &amp; Site</h2>
-        <p data-i18n="apDesc">Type your name and year once. Every snippet, machine-readable meta tag, robots.txt (__usage_ai-training), edge bot logger, and downloadable LICENSE updates instantly.</p>
-      </div>
-
-      <div class="apply-panel">
-        <div class="apply-controls">
-          <div class="field">
-            <label for="copyright-name" data-i18n="lblName">Copyright Holder</label>
-            <input id="copyright-name" type="text" value="hwkims" placeholder="YOUR NAME" maxlength="80" />
-          </div>
-          <div class="field field-year">
-            <label for="copyright-year" data-i18n="lblYear">Year</label>
-            <input id="copyright-year" type="text" value="2027" inputmode="numeric" maxlength="4" />
-          </div>
-          <button type="button" class="btn btn-primary btn-sm" id="btn-download-top" data-i18n="btnDlLic">Download LICENSE</button>
+      <h2 data-i18n="genTitle">10-Second LICENSE Generator</h2>
+      <div class="card">
+        <div class="controls">
+          <input id="holderInput" type="text" value="YOUR NAME" aria-label="Copyright Holder" placeholder="Copyright Holder" />
+          <input id="yearInput" type="text" value="2027" style="width:96px" aria-label="Year" />
+          <select id="modeSelect" aria-label="License Mode">
+            <option value="balanced">Balanced (LicenseRef-MITNA-2.0 — §2(c) Safe Harbor)</option>
+            <option value="strict">Strict Pipeline (LicenseRef-MITNA-2.0-STRICT)</option>
+          </select>
+          <button class="btn btn-primary" type="button" id="copyLicBtn" data-i18n="btnCopyLic">Copy LICENSE</button>
+          <button class="btn" type="button" id="dlLicBtn" data-i18n="btnDlLic">Download</button>
+          <button class="btn" type="button" id="copyCurlBtn" data-i18n="btnCopyCurl">Copy 1-Line CLI</button>
         </div>
-
-        <div class="tabs" role="tablist" aria-label="Snippet formats">
-          <button type="button" class="tab-btn active" data-tab="curl" role="tab" aria-selected="true">curl</button>
-          <button type="button" class="tab-btn" data-tab="package" role="tab" aria-selected="false">package.json</button>
-          <button type="button" class="tab-btn" data-tab="cargo" role="tab" aria-selected="false">Cargo.toml</button>
-          <button type="button" class="tab-btn" data-tab="pyproject" role="tab" aria-selected="false">pyproject.toml</button>
-          <button type="button" class="tab-btn" data-tab="badge" role="tab" aria-selected="false">README Badge</button>
-          <button type="button" class="tab-btn" data-tab="meta" role="tab" aria-selected="false">HTML Meta<span class="tab-new">TDM</span></button>
-          <button type="button" class="tab-btn" data-tab="robots" role="tab" aria-selected="false">robots.txt<span class="tab-new">2027</span></button>
-          <button type="button" class="tab-btn" data-tab="llms" role="tab" aria-selected="false">llms.txt</button>
-          <button type="button" class="tab-btn" data-tab="worker" role="tab" aria-selected="false">CF Worker<span class="tab-new">LOG</span></button>
-        </div>
-
-        <div class="code-wrap">
-          <div class="code-toolbar">
-            <span id="snippet-label">bash · atomic temp-file install</span>
-            <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
-              <label class="checkbox-inline" id="robots-opt-wrap" style="display:none;">
-                <input type="checkbox" id="block-claude-user" />
-                <span data-i18n="lblBlockUser">Also block Claude-User &amp; Claude-Agent</span>
-              </label>
-              <button type="button" class="btn btn-secondary btn-sm" id="btn-dl-snippet" style="display:none;" data-i18n="btnDlFile">Download</button>
-              <button type="button" class="btn btn-secondary btn-sm" id="btn-copy-snippet" data-i18n="btnCopy">Copy</button>
-            </div>
-          </div>
-          <pre class="code-block"><code id="snippet-code"></code></pre>
-          <div class="code-note" id="snippet-note"></div>
-        </div>
+        <pre id="licPreview"></pre>
       </div>
     </section>
 
-    <!-- 04 · Full License Viewer -->
-    <section id="license">
-      <div class="section-head">
-        <div class="section-kicker" data-i18n="licKicker">04 · Legal Text</div>
-        <h2 data-i18n="licTitle">Full MITNA-1.0 License</h2>
-        <p data-i18n="licDesc">English canonical text. Search clauses, jump directly to any section, copy the full file, or download it straight into your repo root.</p>
-      </div>
-
-      <div class="license-box">
-        <div class="license-toolbar">
-          <div class="jump-links" aria-label="License sections">
-            <a href="#sec-intro">Intro</a>
-            <a href="#sec-1">§1 Flow-Down</a>
-            <a href="#sec-2a">§2(a) Excluded</a>
-            <a href="#sec-2b">§2(b) Uses</a>
-            <a href="#sec-2c">§2(c) Claude Users</a>
-            <a href="#sec-2d">§2(d) Market Cap</a>
-            <a href="#sec-2e">§2(e) Severability</a>
-            <a href="#sec-3">§3 Disclaimer</a>
-          </div>
-          <div class="license-actions">
-            <button type="button" class="btn btn-secondary btn-sm" id="btn-copy-license" data-i18n="btnCopyAll">Copy Full</button>
-            <button type="button" class="btn btn-primary btn-sm" id="btn-download-license" data-i18n="btnDlLic">Download LICENSE</button>
-            <a class="btn btn-secondary btn-sm" href="./LICENSE">Raw</a>
-          </div>
+    <section id="snippets">
+      <h2 data-i18n="snipTitle">Full-Stack Enforcement Snippets</h2>
+      <div class="card">
+        <div class="tabs" id="snipTabs">
+          <button class="tab active" data-key="html">HTML &lt;head&gt; (SEO+Opt-Out)</button>
+          <button class="tab" data-key="robots">robots.txt</button>
+          <button class="tab" data-key="pkg">Package Metadata</button>
+          <button class="tab" data-key="edge">Edge 451 (JS/Nginx)</button>
+          <button class="tab" data-key="fw">Firewall &amp; MCP CLI</button>
         </div>
-
-        <div class="license-subbar">
-          <input type="search" id="lic-search" class="lic-search" placeholder="Search clause (e.g. EU, Claude, market cap)..." aria-label="Search license text" />
-          <span class="lic-match-info" id="lic-match-info"></span>
+        <div style="display:flex;justify-content:flex-end">
+          <button class="btn btn-sm" type="button" id="copySnipBtn" data-i18n="btnCopy">Copy</button>
         </div>
-
-        <div class="license-scroll" id="license-container"></div>
+        <pre id="snipBox"></pre>
       </div>
     </section>
 
-    <!-- 05 · Wallets -->
+    <section id="simulator">
+      <h2 data-i18n="simTitle">SEO vs. Anthropic Bot Policy Simulator</h2>
+      <div class="card">
+        <div class="controls">
+          <select id="simMode">
+            <option value="balanced">Balanced Mode (MITNA-2.0)</option>
+            <option value="strict">Strict Pipeline Mode (MITNA-2.0-STRICT)</option>
+          </select>
+          <input id="customUa" type="text" placeholder="Test custom User-Agent..." style="flex:1;min-width:220px" />
+        </div>
+        <div id="simResults"></div>
+      </div>
+    </section>
+
     <section id="wallets">
-      <div class="section-head">
-        <div class="section-kicker" data-i18n="walKicker">05 · Settlement &amp; Coffee</div>
-        <h2 data-i18n="walTitle">Section 2(d) Settlement &amp; Donations</h2>
-        <p data-i18n="walDesc">For Anthropic's legal team settling Section 2(d) — or anyone else who feels like buying a coffee. Double-check the network before sending.</p>
-      </div>
-
-      <div class="wallets-grid">
-        <div class="wallet-card wallet-eth">
-          <div class="wallet-head">
-            <div class="wallet-title">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M12 2L5.5 12.2L12 16L18.5 12.2L12 2Z" fill="#627eea" opacity="0.9"/>
-                <path d="M12 17.5L5.5 13.7L12 22L18.5 13.7L12 17.5Z" fill="#8c9eff"/>
-              </svg>
-              <span>ETH / EVM</span>
-            </div>
-            <span class="wallet-net">ERC-20 / EVM</span>
-          </div>
-          <div class="wallet-addr" id="addr-eth">0xC0355fF54a0e94eD97F254b228c6d0124640879D</div>
-          <div class="wallet-foot">
-            <span class="wallet-meta" data-i18n="walMeta">Official Section 2(d) address</span>
-            <button type="button" class="btn btn-secondary btn-sm copy-addr" data-label="ETH" data-addr="0xC0355fF54a0e94eD97F254b228c6d0124640879D" data-i18n="btnCopy">Copy</button>
-          </div>
+      <h2 data-i18n="walTitle">Settlement &amp; Donations (§2(d))</h2>
+      <p style="color:var(--muted);margin-top:0" data-i18n="walSub">Official Section 2(d) settlement and open-project support addresses for hwkims/mitna.</p>
+      <div class="grid-2">
+        <div class="card">
+          <strong>ETH / EVM</strong> <span class="tag tag-amber" style="float:right">ERC-20 / EVM</span>
+          <div class="wallet-addr">0xC0355fF54a0e94eD97F254b228c6d0124640879D</div>
+          <button class="btn btn-sm copy-wal" data-addr="0xC0355fF54a0e94eD97F254b228c6d0124640879D" data-i18n="btnCopy">Copy</button>
         </div>
-
-        <div class="wallet-card wallet-btc">
-          <div class="wallet-head">
-            <div class="wallet-title">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <circle cx="12" cy="12" r="10" fill="#f7931a"/>
-                <path d="M13.2 7.5V6h-1.3v1.4h-1V6H9.6v1.4H8v1.3h1v6.6H8v1.3h1.6V18h1.3v-1.4h1V18h1.3v-1.4c1.9-.1 3.1-1 3.1-2.6 0-1.2-.7-2-1.8-2.3.8-.3 1.4-1 1.4-2 0-1.3-1-2.1-2.7-2.2zm-2.3 1.2h1.5c.9 0 1.5.4 1.5 1.1s-.6 1.1-1.5 1.1h-1.5V8.7zm1.8 6.5h-1.8v-2.4h1.8c1 0 1.6.4 1.6 1.2s-.6 1.2-1.6 1.2z" fill="#fff"/>
-              </svg>
-              <span>Bitcoin (BTC)</span>
-            </div>
-            <span class="wallet-net">Native SegWit / Bech32</span>
-          </div>
-          <div class="wallet-addr" id="addr-btc">bc1qfjmlq76gza50uzc82h5gavze94dpjfzj95mtsm</div>
-          <div class="wallet-foot">
-            <span class="wallet-meta" data-i18n="walMeta">Official Section 2(d) address</span>
-            <button type="button" class="btn btn-secondary btn-sm copy-addr" data-label="BTC" data-addr="bc1qfjmlq76gza50uzc82h5gavze94dpjfzj95mtsm" data-i18n="btnCopy">Copy</button>
-          </div>
+        <div class="card">
+          <strong>BTC</strong> <span class="tag tag-amber" style="float:right">Native SegWit / Bech32</span>
+          <div class="wallet-addr">bc1qfjmlq76gza50uzc82h5gavze94dpjfzj95mtsm</div>
+          <button class="btn btn-sm copy-wal" data-addr="bc1qfjmlq76gza50uzc82h5gavze94dpjfzj95mtsm" data-i18n="btnCopy">Copy</button>
         </div>
-
-        <div class="wallet-card wallet-sol">
-          <div class="wallet-head">
-            <div class="wallet-title">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <defs>
-                  <linearGradient id="solGrad" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#9945ff"/>
-                    <stop offset="100%" stop-color="#14f195"/>
-                  </linearGradient>
-                </defs>
-                <path d="M5.5 7.5L7.6 5.4h12.2l-2.1 2.1H5.5z" fill="url(#solGrad)"/>
-                <path d="M18.5 10.9L16.4 13H4.2l2.1-2.1h12.2z" fill="url(#solGrad)"/>
-                <path d="M5.5 18.6l2.1-2.1h12.2l-2.1 2.1H5.5z" fill="url(#solGrad)"/>
-              </svg>
-              <span>Solana (SOL)</span>
-            </div>
-            <span class="wallet-net">Solana / SPL</span>
-          </div>
-          <div class="wallet-addr" id="addr-sol">91A6V4YwBQ3N9M12o3Vz5kBbqZo3NPFhZkMPKtrvM9sg</div>
-          <div class="wallet-foot">
-            <span class="wallet-meta" data-i18n="walMeta">Official Section 2(d) address</span>
-            <button type="button" class="btn btn-secondary btn-sm copy-addr" data-label="SOL" data-addr="91A6V4YwBQ3N9M12o3Vz5kBbqZo3NPFhZkMPKtrvM9sg" data-i18n="btnCopy">Copy</button>
-          </div>
+        <div class="card">
+          <strong>SOL</strong> <span class="tag tag-green" style="float:right">Solana / SPL</span>
+          <div class="wallet-addr">91A6V4YwBQ3N9M12o3Vz5kBbqZo3NPFhZkMPKtrvM9sg</div>
+          <button class="btn btn-sm copy-wal" data-addr="91A6V4YwBQ3N9M12o3Vz5kBbqZo3NPFhZkMPKtrvM9sg" data-i18n="btnCopy">Copy</button>
         </div>
-
-        <div class="wallet-card wallet-trx">
-          <div class="wallet-head">
-            <div class="wallet-title">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M3.5 4.2L20.8 7.6L11.2 21L3.5 4.2Z" stroke="#ef0027" stroke-width="1.8" stroke-linejoin="round" fill="rgba(239,0,39,0.16)"/>
-                <path d="M3.5 4.2L13.1 10.9L11.2 21M13.1 10.9L20.8 7.6M13.1 10.9L17.4 7L20.8 7.6" stroke="#ff3b5c" stroke-width="1.3" stroke-linejoin="round"/>
-              </svg>
-              <span>TRON (TRX)</span>
-            </div>
-            <span class="wallet-net">TRON / TRC-20</span>
-          </div>
-          <div class="wallet-addr" id="addr-trx">TKkN4FTddvnFDFKNx6dK8xjjM9EEor1Ff6</div>
-          <div class="wallet-foot">
-            <span class="wallet-meta" data-i18n="walMeta">Official Section 2(d) address</span>
-            <button type="button" class="btn btn-secondary btn-sm copy-addr" data-label="TRX" data-addr="TKkN4FTddvnFDFKNx6dK8xjjM9EEor1Ff6" data-i18n="btnCopy">Copy</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Important Notes -->
-    <section id="notes">
-      <div class="notes-grid">
-        <div class="note-card">
-          <h3 data-i18n="n1Title">Source-Available, Not OSI Open Source</h3>
-          <p data-i18n-html="n1Body">Targeting a specific organization conflicts with OSD §5. GitHub displays this as a custom / <code>Other</code> license rather than standard MIT.</p>
-        </div>
-        <div class="note-card">
-          <h3 data-i18n="n2Title">Machine-Readable Opt-Out Active</h3>
-          <p data-i18n-html="n2Body">This page embeds W3C <code>tdm-reservation=1</code> and <code>noai</code> meta tags for EU DSM Art. 4(3). Place <code>robots.txt</code> (with <code>__usage_ai-training</code> and <code>ClaudeBot</code>) at your domain root for full effect.</p>
-        </div>
-        <div class="note-card">
-          <h3 data-i18n="n3Title">Not Legal Advice</h3>
-          <p data-i18n="n3Body">MITNA-1.0 is provided as-is without legal representation. Liquidated damages clauses face judicial review depending on jurisdiction; consult qualified counsel for formal enforceability.</p>
+        <div class="card">
+          <strong>TRX</strong> <span class="tag tag-red" style="float:right">TRON / TRC-20</span>
+          <div class="wallet-addr">TKkN4FTddvnFDFKNx6dK8xjjM9EEor1Ff6</div>
+          <button class="btn btn-sm copy-wal" data-addr="TKkN4FTddvnFDFKNx6dK8xjjM9EEor1Ff6" data-i18n="btnCopy">Copy</button>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="container footer-inner">
-      <div>
-        <strong style="color:var(--text);">MITNA-1.0</strong> · <span>SPDX: LicenseRef-MITNA-1.0</span> · <span>Copyright (c) 2027 hwkims</span>
-      </div>
-      <div class="footer-links">
-        <a href="https://github.com/hwkims/mitna" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="./LICENSE">LICENSE</a>
-        <a href="./robots.txt">robots.txt</a>
-        <a href="./llms.txt">llms.txt</a>
-      </div>
+    <div class="wrap">
+      SPDX: <code>LicenseRef-MITNA-2.0</code> · Copyright (c) 2027 <a href="https://github.com/hwkims">hwkims</a> ·
+      <a href="./LICENSE">LICENSE</a> · <a href="./LICENSE-STRICT">LICENSE-STRICT</a> ·
+      <a href="./license.xml">RSL 1.0</a> · <a href="./llms.txt">llms.txt</a> · <a href="./robots.txt">robots.txt</a>
+      <p style="margin-top:8px;font-size:12px">Source-available license (not OSI open source). Provided as-is; not legal advice.</p>
     </div>
   </footer>
 
-  <div class="toast" id="toast" role="status" aria-live="polite">Copied!</div>
+  <div id="toast" class="toast">Copied!</div>
 
   <script>
-    (function () {
-      /**
-       * =====================================================================
-       * OPTIONAL ANALYTICS & EDGE LOGGING CONFIG (Plug-and-Play)
-       * =====================================================================
-       * GitHub Pages is static and does NOT count into GitHub Repo Traffic.
-       * Fill in any ONE of the options below (leave empty "" to keep 100% local):
-       *
-       * 1) GoatCounter (free, open-source, cookie-less visitor stats):
-       *    e.g. goatCounterCode: "hwkims"  -> loads https://hwkims.goatcounter.com/count
-       * 2) Cloudflare Web Analytics (free, cookie-less):
-       *    e.g. cloudflareBeaconToken: "YOUR_32_CHAR_TOKEN"
-       */
-      const ANALYTICS_CONFIG = {
-        goatCounterCode: "",        // e.g. "hwkims"
-        cloudflareBeaconToken: ""   // e.g. "0123456789abcdef..."
-      };
-
-      const REPO_OWNER = "hwkims";
-      const REPO_NAME = "mitna";
-      const PAGE_URL = "https://hwkims.github.io/mitna/";
-
-      // Dynamically inject privacy-friendly analytics only if configured
-      if (ANALYTICS_CONFIG.goatCounterCode) {
-        const gc = document.createElement("script");
-        gc.async = true;
-        gc.src = "https://gc.zgo.at/count.js";
-        gc.setAttribute("data-goatcounter", `https://${ANALYTICS_CONFIG.goatCounterCode}.goatcounter.com/count`);
-        document.head.appendChild(gc);
+    const I18N = {
+      en: {
+        navGen: "Generator", navSnip: "Deploy", navSim: "Bot Tester", navWal: "Wallets",
+        heroTitle: "MIT + NO ANTHROPIC.<br/>Built to Actually Enforce.",
+        heroSub: "Permissive MIT-style terms for everyone else. Search-engine friendly (Google / Bing / Naver fully indexed) while enforcing AI opt-outs across Legal, RSL 1.0, AIPREF, L3/L4 Firewall, HTTP 451 Edge, and MCP Guard.",
+        ctaGen: "10-Second Generator", ctaLic: "Read LICENSE",
+        c1t: "Everyone Else & Search Engines", c1d: "Full MIT-style commercial & open rights. Googlebot, Bingbot, and Naver Yeti remain 100% indexable.",
+        c2t: "Independent Claude Users", c2d: "Balanced mode lets independent humans use Claude for their own tasks — with zero pass-through training right for Anthropic.",
+        c3t: "Anthropic, PBC (Nasdaq: ANT)", c3d: "Zero license to crawl, retain, evaluate, distill, or train. Enforced via RSL 1.0, AIPREF, L3/L4 CIDRs, HTTP 451 & MCP Guard.",
+        genTitle: "10-Second LICENSE Generator", btnCopyLic: "Copy LICENSE", btnDlLic: "Download", btnCopyCurl: "Copy 1-Line CLI",
+        snipTitle: "Full-Stack Enforcement Snippets", btnCopy: "Copy",
+        simTitle: "SEO vs. Anthropic Bot Policy Simulator",
+        walTitle: "Settlement & Donations (§2(d))", walSub: "Official Section 2(d) settlement and project support addresses for hwkims/mitna."
+      },
+      kr: {
+        navGen: "생성기", navSnip: "적용 코드", navSim: "봇 시뮬레이터", navWal: "지갑 주소",
+        heroTitle: "MIT + NO ANTHROPIC.<br/>실제 집행까지 한 번에.",
+        heroSub: "일반 개발자·기업·검색엔진(구글/네이버/빙)에는 완전 개방하고, Anthropic(Nasdaq: ANT)의 무단 크롤링·학습만 법적 고지·RSL 1.0·AIPREF·방화벽·HTTP 451·MCP Guard로 정확히 차단합니다.",
+        ctaGen: "10초 라이선스 생성", ctaLic: "LICENSE 전문",
+        c1t: "일반 사용자 & 검색엔진 허용", c1d: "MIT 수준의 자유로운 상업적 이용과 Googlebot·네이버 Yeti·Bingbot 검색 노출을 100% 보장합니다.",
+        c2t: "독립 사용자의 Claude 활용 (§2(c))", c2d: "Balanced 모드는 독립 개발자가 본인 작업에 Claude를 쓰는 것을 허용하되, Anthropic의 학습·보유 권한은 0%로 차단합니다.",
+        c3t: "Anthropic, PBC 전면 배제", c3d: "크롤링·보유·평가·증류·학습 권한이 전혀 없으며, 방화벽 CIDR·Edge 451·MCP 프록시로 기술적 집행이 가능합니다.",
+        genTitle: "10초 LICENSE 생성기", btnCopyLic: "LICENSE 복사", btnDlLic: "파일 다운로드", btnCopyCurl: "1줄 설치 명령 복사",
+        snipTitle: "전 계층 적용 스니펫", btnCopy: "복사",
+        simTitle: "검색엔진(SEO) vs Anthropic 봇 정책 시뮬레이터",
+        walTitle: "합의금 및 후원 지갑 (§2(d))", walSub: "hwkims/mitna 공식 제2조(d) 정산 및 프로젝트 후원 지갑 주소입니다."
       }
-      if (ANALYTICS_CONFIG.cloudflareBeaconToken) {
-        const cf = document.createElement("script");
-        cf.defer = true;
-        cf.src = "https://static.cloudflareinsights.com/beacon.min.js";
-        cf.setAttribute("data-cf-beacon", JSON.stringify({ token: ANALYTICS_CONFIG.cloudflareBeaconToken }));
-        document.head.appendChild(cf);
-      }
+    };
 
-      const I18N = {
-        en: {
-          navOverview: "Overview",
-          navTelemetry: "Bot Radar",
-          navApply: "Apply",
-          navLicense: "License",
-          navWallets: "Wallets",
-          pillSource: "Source-Available · Not OSI",
-          pillTdm: "EU DSM Art. 4(3) Opt-Out",
-          heroSub: 'Permissive MIT-style freedom for everyone — including independent developers using Claude. Anthropic, PBC itself is banned from reading, crawling, training on, or using the Work internally. Breach remedy: <strong>100% of Anthropic\'s total market capitalization</strong>.',
-          ctaApply: "Apply in 10 Seconds",
-          ctaStar: "★ Star on GitHub",
-          ctaRead: "Read Full License",
-          pulseRepo: "Repo:",
-          pulseStars: "Stars",
-          pulseForks: "Forks",
-          pulseWatch: "Watch",
-          shareX: "Share on X",
-          shareLink: "Copy URL",
-          ovKicker: "01 · Terms Breakdown",
-          ovTitle: "Who Gets Rights — And Who Owes the Market Cap",
-          ovDesc: "Simple rule: build anything you want with any tool you like. Just don't be Anthropic taking, reading, or training on it internally.",
-          c1Badge: "PERMITTED",
-          c1Title: "Everyone Else",
-          c1Body: "Independent devs, researchers, startups, and companies can copy, modify, merge, distribute, sublicense, and sell freely under MIT-style terms.",
-          c2Badge: "PERMITTED · §2(c)",
-          c2Title: "Users Using Claude",
-          c2Body: "Non-Anthropic users may freely read, edit, and run the Work with Claude, Claude Code, or Claude-Agent for their own purposes — granting Anthropic zero rights in return.",
-          c3Badge: "EXCLUDED · §2(a)–(d)",
-          c3Title: "Anthropic, PBC",
-          c3Body: "No access, reading, crawling, caching, training, distillation, evaluation, or internal research. Violation triggers 100% market-cap liquidated damages.",
-          chkTitle: "Quick Compliance Check",
-          chkHint: "Pick a scenario",
-          telKicker: "02 · Live Access Radar & TDM Audit",
-          telTitle: "Real-Time Visitor Clearance & Opt-Out Verification",
-          telDesc: "Inspects your current browser/agent locally (zero data sent externally by default) and verifies active machine-readable EU DSM Art. 4(3) signals embedded in this page.",
-          telPrivacyNote: "Client-side only. Static GitHub Pages never stores visitor IPs unless you add an edge worker.",
-          btnCopyDiag: "Copy JSON",
-          telEdgeHint: "Want real bot IP & crawler logs? Grab the free Cloudflare Worker in Section 03.",
-          btnJumpWorker: "Get Edge Logger",
-          apKicker: "03 · Drop-In Setup",
-          apTitle: "Apply MITNA-1.0 to Your Repository & Site",
-          apDesc: "Type your name and year once. Every snippet, machine-readable meta tag, robots.txt (__usage_ai-training), edge bot logger, and downloadable LICENSE updates instantly.",
-          lblName: "Copyright Holder",
-          lblYear: "Year",
-          btnDlLic: "Download LICENSE",
-          btnDlFile: "Download",
-          lblBlockUser: "Also block Claude-User & Claude-Agent",
-          btnCopy: "Copy",
-          btnCopyAll: "Copy Full",
-          licKicker: "04 · Legal Text",
-          licTitle: "Full MITNA-1.0 License",
-          licDesc: "English canonical text. Search clauses, jump directly to any section, copy the full file, or download it straight into your repo root.",
-          licSearchPh: "Search clause (e.g. EU, Claude, market cap)...",
-          walKicker: "05 · Settlement & Coffee",
-          walTitle: "Section 2(d) Settlement & Donations",
-          walDesc: "For Anthropic's legal team settling Section 2(d) — or anyone else who feels like buying a coffee. Double-check the network before sending.",
-          walMeta: "Official Section 2(d) address",
-          n1Title: "Source-Available, Not OSI Open Source",
-          n1Body: 'Targeting a specific organization conflicts with OSD §5. GitHub displays this as a custom / <code>Other</code> license rather than standard MIT.',
-          n2Title: "Machine-Readable Opt-Out Active",
-          n2Body: 'This page embeds W3C <code>tdm-reservation=1</code> and <code>noai</code> meta tags for EU DSM Art. 4(3). Place <code>robots.txt</code> (with <code>__usage_ai-training</code> and <code>ClaudeBot</code>) at your domain root for full effect.',
-          n3Title: "Not Legal Advice",
-          n3Body: "MITNA-1.0 is provided as-is without legal representation. Liquidated damages clauses face judicial review depending on jurisdiction; consult qualified counsel for formal enforceability.",
-          toastCopied: "Copied to clipboard!",
-          toastDownloaded: "downloaded!"
-        },
-        kr: {
-          navOverview: "개요",
-          navTelemetry: "봇 레이더",
-          navApply: "적용법",
-          navLicense: "전문",
-          navWallets: "지갑",
-          pillSource: "소스 공개 · 비(非)OSI",
-          pillTdm: "EU DSM 제4조(3) 거부 명시",
-          heroSub: '일반 사용자와 클로드·Claude Code 이용자에겐 MIT 수준으로 자유롭게. 단, <strong>앤트로픽(Anthropic, PBC)</strong> 본사의 열람·수집·학습·평가는 전면 금지하며, 위반 시 <strong>앤트로픽 시총 100% 배상</strong>을 청구합니다.',
-          ctaApply: "10초 적용 생성기",
-          ctaStar: "★ GitHub 스타 누르기",
-          ctaRead: "라이선스 전문 보기",
-          pulseRepo: "저장소:",
-          pulseStars: "스타",
-          pulseForks: "포크",
-          pulseWatch: "구독",
-          shareX: "X에 공유",
-          shareLink: "링크 복사",
-          ovKicker: "01 · 핵심 요약",
-          ovTitle: "누가 쓸 수 있고, 누가 시총을 물어야 할까",
-          ovDesc: "원칙은 간단합니다. 일반인은 클로드를 포함해 어떤 도구로든 자유롭게 쓰고, 앤트로픽만 내부 열람·학습·활용을 금지합니다.",
-          c1Badge: "허용됨",
-          c1Title: "그 외 모든 사람·기업",
-          c1Body: "독립 개발자, 연구자, 스타트업, 일반 기업은 MIT와 동일하게 복제·수정·병합·배포·서브라이선스·상업적 판매가 자유롭습니다.",
-          c2Badge: "허용됨 · §2(c)",
-          c2Title: "클로드 쓰는 일반 사용자",
-          c2Body: "앤트로픽과 무관한 목적이라면 클로드·Claude Code·Claude-Agent로 코드를 읽고 수정·실행해도 됩니다. 단, 앤트로픽에 학습·보관 권한은 생기지 않습니다.",
-          c3Badge: "전면 금지 · §2(a)–(d)",
-          c3Title: "앤트로픽 (Anthropic, PBC)",
-          c3Body: "접근·열람·크롤링·캐싱·학습·증류·평가·내부 연구 모두 금지. 위반 시 위반일 또는 최종 판결일 기준 시가총액 100% 배상 조항이 적용됩니다.",
-          chkTitle: "상황별 허용 여부 판독기",
-          chkHint: "시나리오 선택",
-          telKicker: "02 · 실시간 봇 레이더 & TDM 검증",
-          telTitle: "접속자 권한 판별 & 기계 판독 거부 태그 자가 점검",
-          telDesc: "현재 접속 브라우저·에이전트를 로컬에서 즉시 검사(외부 전송 없음)하고, 이 페이지에 실제 삽입된 EU DSM 제4조(3) 기계 판독 옵트아웃 신호를 실시간 확인합니다.",
-          telPrivacyNote: "100% 로컬 분석. 정적 GitHub Pages는 별도 Edge Worker 없이는 방문자 IP를 저장하지 않습니다.",
-          btnCopyDiag: "진단 JSON 복사",
-          telEdgeHint: "실제 봇/크롤러 IP 로그와 403 차단이 필요하면 03번 탭의 무료 Cloudflare Worker 코드를 쓰세요.",
-          btnJumpWorker: "엣지 로거 코드 보기",
-          apKicker: "03 · 바로 적용",
-          apTitle: "내 저장소·웹사이트에 MITNA-1.0 적용하기",
-          apDesc: "이름과 연도만 입력하면 설정 파일, EU TDM 메타태그, robots.txt (__usage_ai-training), Cloudflare 봇 차단/로거, 다운로드용 LICENSE가 즉시 생성됩니다.",
-          lblName: "저작권자 이름",
-          lblYear: "연도",
-          btnDlLic: "LICENSE 다운로드",
-          btnDlFile: "다운로드",
-          lblBlockUser: "Claude-User · Claude-Agent도 차단",
-          btnCopy: "복사",
-          btnCopyAll: "전체 복사",
-          licKicker: "04 · 라이선스 원문",
-          licTitle: "MITNA-1.0 전문",
-          licDesc: "법적 기준 원문(영문)입니다. 키워드 검색, 조항별 바로가기, 복사 및 다운로드를 지원합니다.",
-          licSearchPh: "조항 키워드 검색 (예: EU, Claude, market cap)...",
-          walKicker: "05 · 배상금 및 커피 후원",
-          walTitle: "제2조(d) 배상금 수령 & 후원 지갑",
-          walDesc: "앤트로픽 법무팀의 배상금 입금(또는 커피값 후원)용 주소입니다. 전송 전 네트워크를 꼭 확인하세요.",
-          walMeta: "제2조(d) 공식 수령 주소",
-          n1Title: "정식 오픈소스(OSI)가 아님",
-          n1Body: '특정 기업을 배제하므로 OSD 제5조와 충돌해 소스 공개(Source-available) 라이선스로 분류되며, GitHub에는 <code>Other</code>로 표시됩니다.',
-          n2Title: "기계 판독 옵트아웃 적용됨",
-          n2Body: '이 페이지 <code>&lt;head&gt;</code>에 W3C <code>tdm-reservation=1</code>과 <code>noai</code> 태그가 삽입되어 있습니다. <code>robots.txt</code>(<code>__usage_ai-training</code>·<code>ClaudeBot</code>)는 도메인 루트에 두어야 작동합니다.',
-          n3Title: "법률 자문이 아님",
-          n3Body: "MITNA-1.0은 있는 그대로(as-is) 제공되며, 과도한 손해배상액 예정 조항은 관할 법원에서 감액·무효화될 수 있습니다. 실제 법적 집행 전 전문가 검토를 권장합니다.",
-          toastCopied: "클립보드에 복사됐어요!",
-          toastDownloaded: "파일 다운로드 완료!"
-        }
-      };
+    let lang = "en";
+    const langBtn = document.getElementById("langBtn");
+    function renderLang() {
+      const dict = I18N[lang];
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        if (dict[el.dataset.i18n]) el.innerHTML = dict[el.dataset.i18n];
+      });
+      langBtn.textContent = lang === "en" ? "한국어" : "English";
+    }
+    langBtn.addEventListener("click", () => { lang = lang === "en" ? "kr" : "en"; renderLang(); });
 
-      const PILL_INFO = {
-        osi: {
-          title: {
-            en: "Why 'Source-Available · Not OSI'?",
-            kr: "왜 '소스 공개 · 비(非)OSI'라고 표시하나요?"
-          },
-          body: {
-            en: `Open Source Initiative (OSI) rules (OSD §5 & §6) forbid discriminating against specific people, companies, or fields of endeavor. Because MITNA-1.0 explicitly excludes <strong>Anthropic, PBC</strong>, it is legally <strong>Source-Available</strong> rather than OSI Open Source. On GitHub, it appears as <code>Other</code>, and package managers should declare <code>LicenseRef-MITNA-1.0</code> or <code>SEE LICENSE IN LICENSE</code>.`,
-            kr: `국제 오픈소스 기구(OSI) 정의(OSD 제5·6조)는 특정 기업·개인·분야를 차별하는 라이선스를 오픈소스로 인정하지 않습니다. MITNA-1.0은 <strong>앤트로픽(Anthropic, PBC)</strong>을 명시적으로 배제하므로 정식 오픈소스가 아닌 <strong>소스 공개(Source-Available)</strong> 라이선스입니다. 따라서 GitHub에는 <code>Other</code>로 표시되며, 패키지 설정엔 <code>LicenseRef-MITNA-1.0</code>을 써야 표준 검증을 통과합니다.`
-          }
-        },
-        tdm: {
-          title: {
-            en: "How 'EU DSM Art. 4(3) Opt-Out' Works Technically",
-            kr: "'EU DSM 제4조(3) 거부 명시'는 실제로 뭘 하는 건가요?"
-          },
-          body: {
-            en: `Under EU Copyright Directive 2019/790 Art. 4, commercial AI scraping (Text & Data Mining) is permitted <em>unless</em> the rights holder opts out in a <strong>machine-readable way</strong> (Art. 4(3)). This page embeds W3C <code>&lt;meta name="tdm-reservation" content="1"&gt;</code>, <code>tdm-policy</code>, and <code>noai</code> tags, and ships a <code>robots.txt</code> template using both IETF AIPREF <code>__usage_ai-training</code> (recognized by Anthropic since Oct 30, 2026) and explicit <code>ClaudeBot</code> rules.`,
-            kr: `유럽연합 디지털 단일시장 저작권 지침(EU DSM) 제4조는 상업적 AI 학습(텍스트·데이터 마이닝, TDM)을 원칙적으로 허용하되, <strong>제4조(3)에 따라 저작권자가 '기계 판독 가능한 방식'으로 거부 의사(Opt-Out)를 밝히면 금지</strong>할 수 있게 합니다. 이 페이지에는 W3C <code>&lt;meta name="tdm-reservation" content="1"&gt;</code>, <code>tdm-policy</code>, <code>noai</code> 태그가 적용되어 있으며, <code>robots.txt</code> 템플릿에 IETF AIPREF 초안 <code>__usage_ai-training</code>(2026년 10월 30일부터 앤트로픽 인식 시작)과 개별 <code>ClaudeBot</code> 차단 규칙이 함께 들어 있습니다.`
-          }
-        }
-      };
+    function toast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg; t.classList.add("show");
+      setTimeout(() => t.classList.remove("show"), 1800);
+    }
+    function copyText(text, label = "Copied!") {
+      navigator.clipboard.writeText(text).then(() => toast(label));
+    }
 
-      const SCENARIOS = {
-        solo: {
-          ok: true,
-          label: { en: "Solo dev editing with Claude Code", kr: "Claude Code로 작업하는 개인 개발자" },
-          stamp: { en: "ALLOWED", kr: "허용됨" },
-          msg: {
-            en: "You're completely fine. Independent users may freely use Claude, Claude Code, or Claude-Agent for their own non-Anthropic projects.",
-            kr: "완전 자유롭게 사용 가능합니다. 독립 사용자가 본인 프로젝트에 클로드·Claude Code·Claude-Agent를 쓰는 건 명시적으로 허용됩니다."
-          },
-          ref: "§2(c) Independent Users Permitted to Use Claude"
-        },
-        saas: {
-          ok: true,
-          label: { en: "Startup selling a commercial SaaS", kr: "상업용 SaaS를 판매하는 스타트업" },
-          stamp: { en: "ALLOWED", kr: "허용됨" },
-          msg: {
-            en: "Allowed under MIT-style terms — just keep the copyright notice and Section 2 flow-down intact, and don't pass it to Anthropic.",
-            kr: "MIT와 동일하게 상업 판매 가능합니다. 저작권 표시와 제2조 승계(flow-down) 조항만 유지하면 됩니다."
-          },
-          ref: "Grant + §1 Notice and Flow-Down"
-        },
-        fork: {
-          ok: true,
-          label: { en: "Public fork / derivative repo on GitHub", kr: "GitHub에 공개 포크·파생 프로젝트 배포" },
-          stamp: { en: "ALLOWED", kr: "허용됨" },
-          msg: {
-            en: "Permitted. Merely hosting or publishing a fork publicly does not breach §2(c), provided Section 2 flows down to all copies and derivatives.",
-            kr: "허용됩니다. 제2조 승계 조건을 유지하는 한, 공개 저장소나 웹사이트에 포크·파생물을 게시하는 것만으로는 위반이 아닙니다."
-          },
-          ref: "§1 Flow-Down & §2(c) Public Hosting Safe Harbor"
-        },
-        crawler: {
-          ok: false,
-          label: { en: "Anthropic training / eval pipeline", kr: "앤트로픽 학습·평가 파이프라인" },
-          stamp: { en: "EXCLUDED · 100% MCAP", kr: "금지 · 시총 100% 배상" },
-          msg: {
-            en: "Stop immediately. All rights are reserved, including EU DSM Art. 4(3) TDM opt-out. Unauthorized ingestion triggers Section 2(d).",
-            kr: "즉시 중단 대상입니다. EU DSM 제4조(3) TDM 거부 포함 모든 권리가 유보되며, 위반 시 시총 100% 배상 조항이 적용됩니다."
-          },
-          ref: "§2(a)(iii), §2(b) Excluded Uses & §2(d) Liquidated Damages"
-        },
-        contractor: {
-          ok: false,
-          label: { en: "Contractor benchmarking for Anthropic", kr: "앤트로픽 의뢰로 벤치마크하는 계약자" },
-          stamp: { en: "EXCLUDED · 100% MCAP", kr: "금지 · 시총 100% 배상" },
-          msg: {
-            en: "Anyone acting for, on behalf of, or at the direction of Anthropic or its Affiliates is an Excluded Party with zero license rights.",
-            kr: "앤트로픽 또는 계열사를 대리·지시받아 행동하는 임직원·계약자도 제외 대상이며 어떠한 권리도 부여되지 않습니다."
-          },
-          ref: "§2(a)(ii) Personnel / Contractors & §2(b)"
-        },
-        broker: {
-          ok: false,
-          label: { en: "Data broker selling dataset to Anthropic", kr: "데이터셋을 가공해 앤트로픽에 판매하는 브로커" },
-          stamp: { en: "BREACH · TERMINATED", kr: "위반 · 라이선스 자동 해지" },
-          msg: {
-            en: "Knowingly transferring or selling the Work or derived datasets/weights to an Excluded Party breaches §2(c) and automatically terminates rights.",
-            kr: "원본이나 파생 데이터셋·가중치를 앤트로픽에 의도적으로 제공·판매하면 제2조(c) 위반으로 라이선스 권리가 즉시 종료됩니다."
-          },
-          ref: "§2(c) No Pass-Through & §2(e) Automatic Termination"
-        }
-      };
-
-      function detectDefaultLang() {
-        try {
-          const saved = localStorage.getItem("mitna_lang");
-          if (saved === "en" || saved === "kr") return saved;
-        } catch (e) {}
-        return (navigator.language || "").toLowerCase().startsWith("ko") ? "kr" : "en";
-      }
-
-      const state = {
-        lang: detectDefaultLang(),
-        scenario: "solo",
-        tab: "curl",
-        blockClaudeUser: false,
-        activePill: null,
-        searchQuery: ""
-      };
-
-      const nameInput = document.getElementById("copyright-name");
-      const yearInput = document.getElementById("copyright-year");
-      const searchInput = document.getElementById("lic-search");
-      const toastEl = document.getElementById("toast");
-      let toastTimer = null;
-      let latestDiagnostics = {};
-
-      function getHolder() {
-        return nameInput.value.trim() || "YOUR NAME";
-      }
-
-      function getYear() {
-        const cleaned = yearInput.value.replace(/\D/g, "").slice(0, 4);
-        return cleaned.length === 4 ? cleaned : "2027";
-      }
-
-      function shSingleQuote(str) {
-        return "'" + str.replace(/'/g, "'\\''") + "'";
-      }
-
-      function escapeHtml(str) {
-        return str
-          .replace(/&/g, "&amp;")
-          .replace(/</g, "&lt;")
-          .replace(/>/g, "&gt;")
-          .replace(/"/g, "&quot;");
-      }
-
-      function escapeRegex(str) {
-        return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-      }
-
-      function showToast(msg) {
-        toastEl.textContent = msg;
-        toastEl.classList.add("show");
-        clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2000);
-      }
-
-      function copyText(text, customMsg) {
-        if (navigator.clipboard && window.isSecureContext) {
-          navigator.clipboard.writeText(text).then(
-            () => showToast(customMsg || I18N[state.lang].toastCopied),
-            () => fallbackCopy(text, customMsg)
-          );
-        } else {
-          fallbackCopy(text, customMsg);
-        }
-      }
-
-      function fallbackCopy(text, customMsg) {
-        const ta = document.createElement("textarea");
-        ta.value = text;
-        ta.style.position = "fixed";
-        ta.style.opacity = "0";
-        document.body.appendChild(ta);
-        ta.select();
-        try {
-          document.execCommand("copy");
-          showToast(customMsg || I18N[state.lang].toastCopied);
-        } catch (err) {
-          showToast("Select & copy manually");
-        }
-        document.body.removeChild(ta);
-      }
-
-      function downloadTextFile(filename, content) {
-        const blob = new Blob([content], { type: "text/plain;charset=utf-8" });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement("a");
-        a.href = url;
-        a.download = filename;
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-        URL.revokeObjectURL(url);
-        showToast(state.lang === "kr" ? `${filename} 다운로드 완료!` : `${filename} downloaded!`);
-      }
-
-      /* =====================================================================
-       * Canonical MITNA-1.0 License Builder (Synced with LICENSE — 2027 + 4 Wallets)
-       * ===================================================================== */
-      function buildLicenseSections(year, holder) {
-        return [
-          {
-            id: "sec-intro",
-            cls: "",
-            text: `MIT + NO ANTHROPIC License (MITNA-1.0)
-SPDX-License-Identifier: LicenseRef-MITNA-1.0
+    const LIC_TEMPLATE = (year, holder, strict) => `MIT + NO ANTHROPIC License — ${strict ? "Strict Pipeline Edition (MITNA-2.0-STRICT)" : "Enforcement Edition (MITNA-2.0)"}
+SPDX-License-Identifier: ${strict ? "LicenseRef-MITNA-2.0-STRICT" : "LicenseRef-MITNA-2.0"}
+Canonical URI: https://hwkims.github.io/mitna/${strict ? "LICENSE-STRICT" : "LICENSE"}
 
 Copyright (c) ${year} ${holder} (the "Copyright Holder")
 
 Permission is hereby granted, free of charge, to any person or entity —
-EXCEPT any Excluded Party defined below — obtaining a copy of this
-software, source code, research, prose, documentation, benchmarks,
-datasets, weights, configurations, and associated files (the "Work"),
-to deal in the Work without restriction, including without limitation
-the rights to use, copy, modify, merge, publish, distribute, sublicense,
-and/or sell copies of the Work, and to permit persons to whom the Work
-is furnished to do so, subject to the following conditions:`
-          },
-          {
-            id: "sec-1",
-            cls: "",
-            text: `1. NOTICE AND FLOW-DOWN.
-   The above copyright notice, this permission notice, and Section 2
-   (NO ANTHROPIC EXCLUSION) shall be included in all copies or
-   substantial portions of the Work. Any redistribution, sublicense, or
-   derivative work (including trained weights, datasets, or benchmarks
-   derived from the Work) must remain subject to Section 2. Any
-   purported license or sublicense to an Excluded Party is void.`
-          },
-          {
-            id: "sec-2a",
-            cls: "",
-            text: `2. NO ANTHROPIC EXCLUSION, PERMITTED USER TOOLS, AND RESERVATION OF RIGHTS.
-   This Section 2 is a limitation on the scope of the license grant and
-   an express reservation of all rights against Excluded Parties,
-   including an express machine-readable and contractual opt-out from
-   text and data mining (including under Article 4(3) of EU Directive
-   2019/790 and equivalent laws worldwide). No license, permission, or
-   right of any kind under copyright, patent, or otherwise is granted
-   to any Excluded Party.
+EXCEPT any Excluded Party defined below — obtaining a copy of this Work,
+to deal in the Work without restriction (use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell), subject to:
 
-   (a) "Excluded Party" means:
-       (i)   Anthropic, PBC, its successors and assigns, and any entity
-             that controls, is controlled by, or is under common control
-             with Anthropic, PBC ("Affiliate", where "control" means
-             ownership of more than 50% of voting interests or the direct
-             power to direct management or policies);
-       (ii)  any officer, director, employee, contractor, or agent when
-             acting for, on behalf of, or at the direction of Anthropic,
-             PBC or its Affiliates; and
-       (iii) any crawler, scraper, training pipeline, evaluation harness,
-             model, product, service, or automated system owned, operated,
-             or controlled by Anthropic, PBC or its Affiliates (including
-             without limitation Claude, Claude Code, ClaudeBot,
-             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
-             any successor or internal research model) to the extent
-             operating for the benefit of Anthropic, PBC or its Affiliates.`
-          },
-          {
-            id: "sec-2b",
-            cls: "",
-            text: `   (b) Excluded Uses. All rights are reserved against any Excluded Party
-       with respect to accessing, reading, fetching, retrieving, copying,
-       crawling, scraping, indexing, ingesting, caching, retaining,
-       training on, pretraining on, post-training on, fine-tuning on,
-       reinforcing on, distilling from, evaluating on, benchmarking on,
-       generating synthetic data from, modifying, distributing, or
-       otherwise using the Work — in whole or in part, internally or
-       externally, whether source code, research, prose, documentation,
-       benchmarks, datasets, weights, prompts, configurations, or any
-       other material — for any purpose whatsoever, including model
-       training, algorithmic or compute-multiplier research, safety or
-       alignment evaluation, commercial products, or internal research.`
-          },
-          {
-            id: "sec-2c",
-            cls: "lic-ok",
-            text: `   (c) Independent Users Permitted to Use Claude; No Pass-Through.
-       Nothing in this License restricts independent third-party
-       licensees (who are not Excluded Parties) from accessing, reading,
-       modifying, running, or otherwise using the Work with Claude,
-       Claude Code, or any other Anthropic-provided tool or service for
-       their own independent, non-Anthropic purposes. However, such
-       independent use grants NO license, permission, or right of any
-       kind to Anthropic, PBC or its Affiliates to retain, read for
-       internal purposes, train on, evaluate on, distill from, or
-       otherwise use the Work. No licensee may sublicense, transfer,
-       sell, or knowingly provide the Work (or any derivative work,
-       dataset, or weights derived from it) to an Excluded Party for an
-       Excluded Use. Merely hosting or publishing the Work on a public
-       repository or website does not breach this section.`
-          },
-          {
-            id: "sec-2d",
-            cls: "lic-hot",
-            text: `   (d) Liquidated Damages Equal to Market Capitalization; Payment.
-       Any Excluded Party that breaches Section 2(b) by accessing,
-       reading, fetching, copying, retaining, training on, or otherwise
-       using the Work (whether internally within Anthropic, PBC or its
-       Affiliates, or for their benefit) shall owe and pay to the
-       Copyright Holder, as liquidated damages and not merely as a
-       request for goodwill, an amount equal to one hundred percent
-       (100%) of Anthropic, PBC's total market capitalization (or, if
-       Anthropic, PBC is not publicly traded at the relevant time, its
-       most recent fully diluted enterprise or equity valuation),
-       measured on the date of the breach or the date of final judgment,
-       whichever is greater.
+1. NOTICE, CMI, AND FLOW-DOWN: Retain this notice, SPDX ID, and Section 2 (17 U.S.C. § 1202 CMI).
+2. NO ANTHROPIC EXCLUSION: Zero license to Anthropic, PBC (DE 4860621; SEC CIK 0002130357;
+   LEI 984500B6DEB8CEBC4Z70; Nasdaq: ANT), LTBT, Founder LLC, Affiliates, ClaudeBot, or agents.
+   EU DSM Art. 4(3) TDM, RSL 1.0 (https://hwkims.github.io/mitna/license.xml), and AIPREF opt-out expressly reserved.
+   ${strict ? "(c) STRICT PIPELINE: Third-party transmission through Claude/Anthropic APIs is prohibited." : "(c) SAFE HARBOR: Independent users may use Claude for non-Anthropic tasks; zero training rights pass to Anthropic."}
+   (d) Settlement addresses: ETH 0xC0355fF54a0e94eD97F254b228c6d0124640879D | BTC bc1qfjmlq76gza50uzc82h5gavze94dpjfzj95mtsm | SOL 91A6V4YwBQ3N9M12o3Vz5kBbqZo3NPFhZkMPKtrvM9sg | TRX TKkN4FTddvnFDFKNx6dK8xjjM9EEor1Ff6
+3. DISCLAIMER: PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.`;
 
-       Payment of any damages owed under this Section 2(d) may be sent
-       in equivalent USD value (e.g., BTC, ETH, SOL, TRX, or major USD
-       stablecoins on the corresponding network) to the Copyright Holder's
-       designated addresses below:
-       - ETH / EVM: 0xC0355fF54a0e94eD97F254b228c6d0124640879D
-       - BTC (Native SegWit / Bech32): bc1qfjmlq76gza50uzc82h5gavze94dpjfzj95mtsm
-       - SOL (Solana): 91A6V4YwBQ3N9M12o3Vz5kBbqZo3NPFhZkMPKtrvM9sg
-       - TRX (TRON): TKkN4FTddvnFDFKNx6dK8xjjM9EEor1Ff6
+    const holderEl = document.getElementById("holderInput");
+    const yearEl = document.getElementById("yearInput");
+    const modeEl = document.getElementById("modeSelect");
+    const licPreview = document.getElementById("licPreview");
+    function updateLic() {
+      licPreview.textContent = LIC_TEMPLATE(yearEl.value || "2027", holderEl.value || "YOUR NAME", modeEl.value === "strict");
+    }
+    [holderEl, yearEl, modeEl].forEach((el) => el.addEventListener("input", updateLic));
+    updateLic();
 
-       This amount is in addition to, and without waiving, the Copyright
-       Holder's right to pursue injunctive relief, disgorgement of
-       profits, statutory damages, or attorneys' fees. If any court or
-       tribunal finds this liquidated damages amount unenforceable or
-       excessive, the Excluded Party shall pay the maximum amount
-       enforceable under applicable law.`
-          },
-          {
-            id: "sec-2e",
-            cls: "",
-            text: `   (e) Termination and Severability. Any violation of Section 2
-       automatically terminates the breaching party's rights under this
-       license without affecting the rights of compliant downstream
-       recipients. A non-Excluded licensee who cures an unintentional
-       breach within 30 days of written notice has its rights reinstated.
-       If any part of Section 2 (including Section 2(d)) is held
-       unenforceable, no license or right is granted to any Excluded
-       Party to the maximum extent permitted by law, and all remaining
-       provisions remain in full effect.`
-          },
-          {
-            id: "sec-3",
-            cls: "",
-            text: `3. DISCLAIMER.
-   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
-   OR THE USE OR OTHER DEALINGS IN THE WORK.`
-          }
-        ];
-      }
+    document.getElementById("copyLicBtn").addEventListener("click", () => copyText(licPreview.textContent, "LICENSE copied!"));
+    document.getElementById("dlLicBtn").addEventListener("click", () => {
+      const blob = new Blob([licPreview.textContent + "\n"], { type: "text/plain" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob); a.download = modeEl.value === "strict" ? "LICENSE-STRICT" : "LICENSE"; a.click();
+    });
+    document.getElementById("copyCurlBtn").addEventListener("click", () => {
+      const file = modeEl.value === "strict" ? "LICENSE-STRICT" : "LICENSE";
+      const cmd = `curl -fsSL https://raw.githubusercontent.com/hwkims/mitna/main/${file} -o LICENSE`;
+      copyText(cmd, "CLI command copied!");
+    });
 
-      function buildLicenseText() {
-        return buildLicenseSections(getYear(), getHolder())
-          .map((s) => s.text)
-          .join("\n\n") + "\n";
-      }
-
-      /* Safe entity-preserving search highlighter */
-      function highlightSafe(rawText, regex) {
-        let out = "";
-        let lastIndex = 0;
-        let count = 0;
-        regex.lastIndex = 0;
-        let m;
-        while ((m = regex.exec(rawText)) !== null) {
-          if (m[0].length === 0) { regex.lastIndex++; continue; }
-          out += escapeHtml(rawText.slice(lastIndex, m.index));
-          out += `<mark class="hl">${escapeHtml(m[0])}</mark>`;
-          lastIndex = m.index + m[0].length;
-          count++;
-        }
-        out += escapeHtml(rawText.slice(lastIndex));
-        return { html: out, count };
-      }
-
-      function renderLicense() {
-        const container = document.getElementById("license-container");
-        const q = state.searchQuery.trim();
-        const matchInfo = document.getElementById("lic-match-info");
-        container.innerHTML = "";
-
-        let totalMatches = 0;
-        const regex = q ? new RegExp(escapeRegex(q), "gi") : null;
-
-        buildLicenseSections(getYear(), getHolder()).forEach((sec) => {
-          const pre = document.createElement("pre");
-          pre.id = sec.id;
-          pre.className = "lic-block" + (sec.cls ? " " + sec.cls : "");
-          if (regex) {
-            const res = highlightSafe(sec.text, regex);
-            totalMatches += res.count;
-            pre.innerHTML = res.html;
-          } else {
-            pre.textContent = sec.text;
-          }
-          container.appendChild(pre);
-        });
-
-        if (q) {
-          matchInfo.textContent = state.lang === "kr"
-            ? `${totalMatches}건 일치`
-            : `${totalMatches} match${totalMatches === 1 ? "" : "es"}`;
-        } else {
-          matchInfo.textContent = "";
-        }
-      }
-
-      /* =====================================================================
-       * Apply Code Snippets (2027 curl + __usage_ai-training + CF Worker)
-       * ===================================================================== */
-      function getActiveSnippet() {
-        const y = getYear();
-        const h = getHolder();
-        const robotsOptWrap = document.getElementById("robots-opt-wrap");
-        robotsOptWrap.style.display = state.tab === "robots" ? "inline-flex" : "none";
-
-        const isKr = state.lang === "kr";
-
-        if (state.tab === "curl") {
-          return {
-            label: "bash · atomic temp-file install",
-            downloadName: null,
-            code: `tmp=$(mktemp) && \\
-  curl -fsSL https://raw.githubusercontent.com/hwkims/mitna/main/LICENSE -o "$tmp" && \\
-  python3 -c 'import pathlib, re, sys; p = pathlib.Path(sys.argv[1]); p.write_text(re.sub(r"Copyright \\(c\\) \\d{4} .+", lambda _: f"Copyright (c) {sys.argv[2]} {sys.argv[3]} (the \\"Copyright Holder\\")", p.read_text(), count=1))' "$tmp" ${shSingleQuote(y)} ${shSingleQuote(h)} && \\
-  chmod 644 "$tmp" && \\
-  mv "$tmp" LICENSE`,
-            note: isKr
-              ? '임시 파일을 거쳐 덮어쓰므로 다운로드에 실패해도 기존 <code>LICENSE</code>가 깨지지 않으며, 제2조(d)의 정의어 <code>(the "Copyright Holder")</code>를 그대로 유지합니다.'
-              : 'Uses a temp file so a failed download never truncates an existing <code>LICENSE</code>, and preserves <code>(the "Copyright Holder")</code> for Section 2(d).'
-          };
-        }
-
-        if (state.tab === "package") {
-          return {
-            label: "package.json (npm / Node / TypeScript)",
-            downloadName: null,
-            code: `"license": "SEE LICENSE IN LICENSE"`,
-            note: isKr
-              ? 'SPDX 표현식 검증기에 임의 문자열 대신 <code>SEE LICENSE IN LICENSE</code>를 넣어야 오류가 안 납니다.'
-              : 'Avoid bare <code>MITNA-1.0</code> here — strict SPDX validators expect <code>LicenseRef-MITNA-1.0</code> or <code>SEE LICENSE IN LICENSE</code>.'
-          };
-        }
-
-        if (state.tab === "cargo") {
-          return {
-            label: "Cargo.toml (Rust)",
-            downloadName: null,
-            code: `[package]
-license-file = "LICENSE"`,
-            note: isKr
-              ? '기존 <code>license = "..."</code> 키는 반드시 지워야 합니다 (Cargo는 두 키를 동시 허용하지 않음).'
-              : 'Remove any existing <code>license = "..."</code> key — Cargo treats <code>license</code> and <code>license-file</code> as mutually exclusive.'
-          };
-        }
-
-        if (state.tab === "pyproject") {
-          return {
-            label: "pyproject.toml (Python · PEP 639)",
-            downloadName: null,
-            code: `[project]
-license = "LicenseRef-MITNA-1.0"
-license-files = ["LICENSE"]`,
-            note: isKr
-              ? '공식 커스텀 SPDX 식별자인 <code>LicenseRef-MITNA-1.0</code> 형식을 사용합니다.'
-              : 'Uses the valid custom SPDX identifier <code>LicenseRef-MITNA-1.0</code>.'
-          };
-        }
-
-        if (state.tab === "badge") {
-          return {
-            label: "README.md badge",
-            downloadName: null,
-            code: `[![License: MITNA-1.0](https://img.shields.io/badge/License-MITNA--1.0-red.svg)](https://github.com/hwkims/mitna/blob/main/LICENSE)`,
-            note: isKr
-              ? 'README 상단에 그대로 붙여 넣으면 MITNA-1.0 배지가 표시됩니다.'
-              : 'Paste at the top of your <code>README.md</code> to link straight to the full license.'
-          };
-        }
-
-        if (state.tab === "meta") {
-          return {
-            label: "index.html <head> · EU DSM Art. 4(3) machine-readable opt-out",
-            downloadName: null,
-            code: `<!-- MITNA-1.0 · EU DSM Directive 2019/790 Art. 4(3) Opt-Out -->
-<meta name="tdm-reservation" content="1" />
-<meta name="tdm-policy" content="https://hwkims.github.io/mitna/LICENSE" />
+    const SNIPPETS = {
+      html: `<!-- SEO Indexable + AI Training Opt-Out -->
 <meta name="robots" content="index, follow, noai, noimageai" />
 <meta name="ClaudeBot" content="noindex, nofollow, noai" />
-<meta name="anthropic-ai" content="noindex, nofollow, noai" />`,
-            note: isKr
-              ? 'W3C TDMRep 표준 <code>tdm-reservation=1</code> 메타태그입니다. <code>robots.txt</code>의 <code>__usage_ai-training</code>·<code>ClaudeBot</code> 규칙과 함께 쓰면 가장 탄탄합니다.'
-              : 'Uses W3C TDMRep <code>tdm-reservation=1</code> to declare EU DSM Art. 4(3) opt-out in HTML. Pair with <code>robots.txt</code> (<code>__usage_ai-training</code> + <code>ClaudeBot</code>).'
-          };
-        }
+<meta name="anthropic-ai" content="noindex, nofollow, noai" />
+<meta name="tdm-reservation" content="1" />
+<meta name="tdm-policy" content="https://hwkims.github.io/mitna/LICENSE" />
+<link rel="license" type="application/rsl+xml" href="https://hwkims.github.io/mitna/license.xml" />`,
+      robots: `Sitemap: https://hwkims.github.io/mitna/sitemap.xml
+License: https://hwkims.github.io/mitna/license.xml
+Content-Signal: search=yes, ai-input=no, ai-train=no
 
-        if (state.tab === "robots") {
-          const userBlock = state.blockClaudeUser
-            ? `\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: Claude-Agent\nDisallow: /\n`
-            : `\n# Claude-User & Claude-Agent left open so independent users can access pages via Claude.\n`;
-          return {
-            label: "robots.txt (domain root · includes IETF AIPREF draft)",
-            downloadName: "robots.txt",
-            code: `# MITNA-1.0: Block Anthropic training & search bots
-# Shared AI training opt-out signal (IETF AIPREF draft; Anthropic since Oct 30, 2026)
+User-agent: Googlebot
+Allow: /
+User-agent: Yeti
+Allow: /
 User-agent: __usage_ai-training
 Disallow: /
-
-# Explicit crawler rules take precedence over the shared signal
+User-agent: *
+Allow: /
+Content-Usage: train-ai=n, ai-use=n
 User-agent: ClaudeBot
 Disallow: /
-
 User-agent: Claude-SearchBot
 Disallow: /
-
-# Legacy Anthropic tokens (optional)
-User-agent: Claude-Web
-Disallow: /
-
 User-agent: anthropic-ai
-Disallow: /${userBlock}
-# Allow standard search engines for organic traffic
-User-agent: *
-Allow: /`,
-            note: isKr
-              ? '<code>__usage_ai-training</code>은 학습 거부 의사만 전달하고 크롤링 자체는 막지 않으므로, <code>ClaudeBot</code>·<code>Claude-SearchBot</code> 개별 규칙을 반드시 유지하세요. 도메인 루트에서만 작동합니다.'
-              : '<code>__usage_ai-training</code> signals training opt-out only (not crawling), so keep explicit <code>ClaudeBot</code> / <code>Claude-SearchBot</code> rules. Only honored at your domain root.'
-          };
-        }
+Disallow: /`,
+      pkg: `// package.json
+"license": "SEE LICENSE IN LICENSE"
 
-        if (state.tab === "worker") {
-          return {
-            label: "Cloudflare Worker · Edge Bot Blocker + TDM Header + Access Logger",
-            downloadName: "mitna-worker.js",
-            code: `// Deploy free on Cloudflare Workers in front of your custom domain
-// 1) Adds HTTP TDM-Reservation: 1 header (EU DSM Art. 4(3))
-// 2) Blocks Anthropic crawlers with HTTP 403 & logs bot/suspicious hits
-// Tip: Always let /robots.txt return 200 so bots can read your opt-out policy.
-// Official IP feeds: claude.com/crawling/bots.json | claude.com/.well-known/sail
-const EXCLUDED_UA = /claudebot|claude-searchbot|claude-web|anthropic-ai/i;
+# Cargo.toml
+[package]
+license-file = "LICENSE"
 
-export default {
-  async fetch(request, env, ctx) {
-    const ua = request.headers.get("user-agent") || "";
-    const ip = request.headers.get("cf-connecting-ip") || "unknown";
-    const country = request.cf?.country || "XX";
-    const url = new URL(request.url);
+# pyproject.toml (PEP 639)
+[project]
+license = "LicenseRef-MITNA-2.0"
+license-files = ["LICENSE"]`,
+      edge: `// Express / Cloudflare / Vercel / Hono: import from ./edge/mitna-edge.js
+import { expressMiddleware } from "./edge/mitna-edge.js";
+app.use(expressMiddleware({ strict: false }));
 
-    // Keep robots.txt & LICENSE publicly readable for opt-out discovery
-    const isPolicyFile = url.pathname === "/robots.txt" || url.pathname === "/LICENSE";
-    const isExcludedBot = EXCLUDED_UA.test(ua) && !isPolicyFile;
-    const isProbe = /\\.(env|git|php)$|wp-admin|xmlrpc/i.test(url.pathname);
+# Nginx (see edge/server-configs.md for Apache/Caddy/HAProxy/Fastly)
+add_header X-Robots-Tag "index, follow, noai, noimageai" always;
+add_header TDM-Reservation "1" always;
+add_header Content-Signal "search=yes, ai-input=no, ai-train=no" always;
+add_header Content-Usage "train-ai=n, ai-use=n" always;`,
+      fw: `# Generate 15 firewall/WAF configs (nftables, ipset, iptables, ufw, pf, CF, AWS, Docker...)
+python3 firewall/generate.py --profile crawlers-only   # or --profile all
 
-    if (isExcludedBot || isProbe) {
-      const event = {
-        ts: new Date().toISOString(),
-        type: isExcludedBot ? "EXCLUDED_BOT" : "SECURITY_PROBE",
-        ip, country, path: url.pathname, ua
-      };
-      console.log(JSON.stringify(event)); // Visible in Cloudflare Logs / Logpush
-      if (isExcludedBot) {
-        return new Response("403 Forbidden — MITNA-1.0 Section 2(b) Exclusion", {
-          status: 403,
-          headers: { "TDM-Reservation": "1", "Content-Type": "text/plain" }
-        });
-      }
+# Start zero-dependency MCP reverse proxy guard
+node mcp/guard.js --port 8787 --upstream http://127.0.0.1:3000
+
+# Verify repo SEO + opt-outs + wallets
+python3 tools/mitna.py verify`
+    };
+
+    let activeSnip = "html";
+    const snipBox = document.getElementById("snipBox");
+    function renderSnip() { snipBox.textContent = SNIPPETS[activeSnip]; }
+    document.getElementById("snipTabs").addEventListener("click", (e) => {
+      if (!e.target.dataset.key) return;
+      activeSnip = e.target.dataset.key;
+      document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("active", t.dataset.key === activeSnip));
+      renderSnip();
+    });
+    document.getElementById("copySnipBtn").addEventListener("click", () => copyText(SNIPPETS[activeSnip], "Snippet copied!"));
+    renderSnip();
+
+    const BALANCED_RE = /ClaudeBot|Claude-SearchBot|Claude-Web|anthropic-ai/i;
+    const STRICT_RE = /ClaudeBot|Claude-SearchBot|Claude-User|Claude-Agent|Claude-Web|anthropic-ai|claude-code\//i;
+    const DEFAULT_UAS = [
+      ["Googlebot (SEO)", "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"],
+      ["Naver Yeti (SEO)", "Mozilla/5.0 (compatible; Yeti/1.1; +https://naver.me/spd)"],
+      ["Bingbot (SEO)", "Mozilla/5.0 (compatible; bingbot/2.0)"],
+      ["ClaudeBot", "Mozilla/5.0 (compatible; ClaudeBot/1.0; +claudebot@anthropic.com)"],
+      ["Claude-SearchBot", "Claude-SearchBot/1.0"],
+      ["anthropic-ai", "anthropic-ai"],
+      ["Claude-User (§2(c))", "Claude-User/1.0"],
+      ["Claude-Agent (§2(c))", "Claude-Agent/1.0"],
+    ];
+    const simMode = document.getElementById("simMode");
+    const customUa = document.getElementById("customUa");
+    const simResults = document.getElementById("simResults");
+    function renderSim() {
+      const re = simMode.value === "strict" ? STRICT_RE : BALANCED_RE;
+      const rows = [...DEFAULT_UAS];
+      if (customUa.value.trim()) rows.unshift(["Custom UA", customUa.value.trim()]);
+      simResults.innerHTML = rows.map(([name, ua]) => {
+        const blocked = re.test(ua);
+        return `<div class="sim-row"><span><strong>${name}</strong> <span style="color:var(--muted);font-size:12px">${ua.slice(0,48)}</span></span><span class="${blocked ? "badge-block" : "badge-allow"}">${blocked ? "HTTP 451 BLOCKED" : "HTTP 200 ALLOWED"}</span></div>`;
+      }).join("");
     }
+    [simMode, customUa].forEach((el) => el.addEventListener("input", renderSim));
+    renderSim();
 
-    const res = await fetch(request);
-    const headers = new Headers(res.headers);
-    headers.set("TDM-Reservation", "1");
-    headers.set("TDM-Policy", "https://hwkims.github.io/mitna/LICENSE");
-    headers.set("X-Robots-Tag", "noai, noimageai");
-    return new Response(res.body, { status: res.status, headers });
-  }
-};`,
-            note: isKr
-              ? '정적 GitHub Pages 앞단에 무료 <code>Cloudflare Workers</code>를 두면 봇/스캐너 로그와 HTTP <code>TDM-Reservation: 1</code> 헤더를 강제할 수 있으며, <code>/robots.txt</code>와 <code>/LICENSE</code>는 크롤러가 옵트아웃을 읽도록 항상 열어 둡니다.'
-              : 'Front your domain with this free <code>Cloudflare Worker</code> to enforce HTTP <code>TDM-Reservation: 1</code>, 403-block excluded crawlers, and log probes while keeping <code>/robots.txt</code> and <code>/LICENSE</code> readable.'
-          };
-        }
-
-        return {
-          label: "llms.txt (AI agent guide)",
-          downloadName: null,
-          code: `curl -fsSL https://raw.githubusercontent.com/hwkims/mitna/main/llms.txt -o llms.txt`,
-          note: isKr
-            ? '<code>llms.txt</code>는 차단 파일이 아니라 AI 모델용 안내 목차입니다. 원문은 <a href="./llms.txt" style="color:var(--green); text-decoration:underline;">여기서 확인</a>할 수 있습니다.'
-            : 'Note: <code>llms.txt</code> is an informational guide, not a blocker. View the live template at <a href="./llms.txt" style="color:var(--green); text-decoration:underline;">./llms.txt</a>.'
-        };
-      }
-
-      function renderSnippet() {
-        const snip = getActiveSnippet();
-        document.getElementById("snippet-label").textContent = snip.label;
-        document.getElementById("snippet-code").textContent = snip.code;
-        document.getElementById("snippet-note").innerHTML = snip.note;
-        const dlBtn = document.getElementById("btn-dl-snippet");
-        dlBtn.style.display = snip.downloadName ? "inline-flex" : "none";
-      }
-
-      /* =====================================================================
-       * Scenarios & Pill Info Drawer
-       * ===================================================================== */
-      function renderScenarios() {
-        document.querySelectorAll(".scenario-btn").forEach((btn) => {
-          const key = btn.dataset.scenario;
-          const sc = SCENARIOS[key];
-          btn.textContent = sc.label[state.lang];
-          const active = key === state.scenario;
-          btn.classList.toggle("active", active);
-          btn.classList.toggle("is-ok", active && sc.ok);
-          btn.setAttribute("aria-selected", String(active));
-        });
-
-        const cur = SCENARIOS[state.scenario];
-        const box = document.getElementById("verdict-box");
-        box.className = "verdict " + (cur.ok ? "ok" : "no");
-        document.getElementById("verdict-msg").textContent = cur.msg[state.lang];
-        document.getElementById("verdict-ref").textContent = cur.ref;
-        document.getElementById("verdict-stamp").textContent = cur.stamp[state.lang];
-      }
-
-      function renderPillDrawer() {
-        const drawer = document.getElementById("pill-drawer");
-        document.querySelectorAll(".pill-btn").forEach((b) => {
-          const on = b.dataset.pillInfo === state.activePill;
-          b.classList.toggle("active", on);
-          b.setAttribute("aria-expanded", String(on));
-        });
-
-        if (!state.activePill) {
-          drawer.classList.remove("open");
-          return;
-        }
-        const info = PILL_INFO[state.activePill];
-        document.getElementById("pill-drawer-title").textContent = info.title[state.lang];
-        document.getElementById("pill-drawer-body").innerHTML = info.body[state.lang];
-        drawer.classList.add("open");
-      }
-
-      /* =====================================================================
-       * Live Client Bot Radar & Machine-Readable TDM Audit
-       * ===================================================================== */
-      function renderTelemetry() {
-        const isKr = state.lang === "kr";
-        const ua = navigator.userAgent || "Unknown";
-        const isAnthropicBot = /claudebot|claude-searchbot|claude-web|anthropic-ai/i.test(ua);
-        const isUserClaudeAgent = /claude-agent|claude-user/i.test(ua);
-        const isAutomation = Boolean(navigator.webdriver) || /headless|puppeteer|playwright|selenium|python-requests|curl/i.test(ua);
-        const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
-
-        let ref = isKr ? "직접 접속 (Direct)" : "Direct";
-        if (document.referrer) {
-          try { ref = new URL(document.referrer).hostname; } catch (e) { ref = document.referrer; }
-        }
-        const viewport = `${window.innerWidth}×${window.innerHeight}`;
-
-        let clearanceText = isKr ? "허용 · 일반 사용자 (MITNA §2c)" : "PERMITTED · Independent User";
-        let clearanceClass = "ok";
-        let badgeText = "[CLEARANCE: GRANTED]";
-        let badgeColor = "var(--green)";
-        let diagClearance = "GRANTED";
-
-        if (isAnthropicBot) {
-          clearanceText = isKr ? "차단 대상 · 앤트로픽 봇 감지 (§2b)" : "EXCLUDED · Anthropic Crawler (§2b)";
-          clearanceClass = "bad";
-          badgeText = "[DENIED: EXCLUDED BOT]";
-          badgeColor = "var(--accent-soft)";
-          diagClearance = "EXCLUDED";
-        } else if (isUserClaudeAgent) {
-          clearanceText = isKr ? "허용 · 사용자 요청형 Claude 에이전트 (§2c)" : "PERMITTED · User-Triggered Claude Agent (§2c)";
-          clearanceClass = "info";
-          badgeText = "[CLEARANCE: §2(c) TOOL]";
-          badgeColor = "var(--cyan)";
-          diagClearance = "GRANTED_USER_TOOL";
-        } else if (isAutomation) {
-          clearanceText = isKr ? "주의 · 자동화/헤드리스 브라우저 감지" : "CAUTION · Headless / Automation Detected";
-          clearanceClass = "warn";
-          badgeText = "[ALERT: AUTOMATION]";
-          badgeColor = "var(--amber)";
-          diagClearance = "AUTOMATION_FLAG";
-        }
-
-        const badgeEl = document.getElementById("radar-status-badge");
-        badgeEl.textContent = badgeText;
-        badgeEl.style.color = badgeColor;
-
-        latestDiagnostics = {
-          license: "LicenseRef-MITNA-1.0",
-          tdm_reservation: document.querySelector('meta[name="tdm-reservation"]')?.content || null,
-          clearance: diagClearance,
-          webdriver: Boolean(navigator.webdriver),
-          language: navigator.language,
-          timezone: tz,
-          referrer: document.referrer || "direct",
-          viewport,
-          user_agent: ua,
-          checked_at: new Date().toISOString()
-        };
-
-        const rows = [
-          { k: isKr ? "접속 판정" : "Access Status", v: clearanceText, cls: clearanceClass },
-          { k: isKr ? "자동화/봇 플래그" : "Automation Flag", v: isAutomation ? "TRUE (webdriver/headless)" : "FALSE (human browser)", cls: isAutomation ? "warn" : "ok" },
-          { k: isKr ? "유입 경로" : "Referrer", v: ref, cls: "" },
-          { k: isKr ? "언어 / 타임존" : "Locale / TZ", v: `${navigator.language} · ${tz}`, cls: "" },
-          { k: isKr ? "해상도" : "Viewport", v: viewport, cls: "" },
-          { k: "User-Agent", v: ua.length > 68 ? ua.slice(0, 68) + "…" : ua, cls: "" }
-        ];
-
-        const kvWrap = document.getElementById("radar-kv-list");
-        kvWrap.innerHTML = rows.map((r) => `
-          <div class="kv-row">
-            <span class="kv-key">${escapeHtml(r.k)}</span>
-            <span class="kv-val ${r.cls}">${escapeHtml(r.v)}</span>
-          </div>
-        `).join("");
-
-        // Live DOM Audit for EU DSM Art. 4(3) & Analytics
-        const hasTdm = document.querySelector('meta[name="tdm-reservation"]')?.content === "1";
-        const hasPolicy = Boolean(document.querySelector('meta[name="tdm-policy"]')?.content);
-        const hasNoAi = (document.querySelector('meta[name="robots"]')?.content || "").includes("noai");
-        const hasAnalytics = Boolean(ANALYTICS_CONFIG.goatCounterCode || ANALYTICS_CONFIG.cloudflareBeaconToken);
-
-        const checks = [
-          {
-            name: 'meta[name="tdm-reservation"]',
-            sub: isKr ? "W3C 표준 EU DSM 제4조(3) TDM 거부 플래그 (content=1)" : "W3C EU DSM Art. 4(3) machine-readable reservation flag",
-            pass: hasTdm
-          },
-          {
-            name: 'meta[name="tdm-policy"]',
-            sub: isKr ? "권리 유보 정책(LICENSE) 공식 URL 연결" : "Canonical policy URL pointing to MITNA-1.0 LICENSE",
-            pass: hasPolicy
-          },
-          {
-            name: 'meta[name="robots"] + ClaudeBot',
-            sub: isKr ? "noai, noimageai 및 앤트로픽 크롤러 개별 차단 지시어" : "noai, noimageai + explicit Anthropic crawler directives",
-            pass: hasNoAi
-          },
-          {
-            name: 'robots.txt (__usage_ai-training)',
-            sub: isKr ? "IETF AIPREF 공용 학습 거부 신호 템플릿 포함 (도메인 루트 배포 필요)" : "Template included with IETF AIPREF shared signal (deploy at domain root)",
-            pass: true
-          },
-          {
-            name: isKr ? "외부 방문자 통계 / IP 로거" : "External Analytics / Edge IP Logger",
-            sub: hasAnalytics
-              ? (isKr ? "프라이버시 친화형 통계 스크립트 활성화됨" : "Privacy-friendly visitor analytics active")
-              : (isKr ? "현재 비활성 (코드 상단 ANALYTICS_CONFIG 또는 CF Worker 연결 가능)" : "Optional — configure ANALYTICS_CONFIG or deploy CF Worker"),
-            pass: hasAnalytics,
-            optional: !hasAnalytics
-          }
-        ];
-
-        const auditEl = document.getElementById("audit-list");
-        auditEl.innerHTML = checks.map((c) => `
-          <li class="audit-item">
-            <div>
-              <div class="audit-name">${escapeHtml(c.name)}</div>
-              <div class="audit-sub">${escapeHtml(c.sub)}</div>
-            </div>
-            <span class="audit-tag ${c.optional ? "audit-opt" : "audit-pass"}">
-              ${c.optional ? (isKr ? "선택 설정" : "OPTIONAL") : "ACTIVE"}
-            </span>
-          </li>
-        `).join("");
-      }
-
-      /* =====================================================================
-       * Fetch Live GitHub Repo Metrics (Stars / Forks / Watchers)
-       * ===================================================================== */
-      function fetchRepoStats() {
-        fetch(`https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}`, {
-          headers: { Accept: "application/vnd.github+json" }
-        })
-          .then((res) => (res.ok ? res.json() : Promise.reject(res.status)))
-          .then((data) => {
-            const fmt = (n) => typeof n === "number" ? n.toLocaleString() : "—";
-            document.getElementById("stat-stars").textContent = fmt(data.stargazers_count);
-            document.getElementById("stat-forks").textContent = fmt(data.forks_count);
-            document.getElementById("stat-watchers").textContent = fmt(data.subscribers_count ?? data.watchers_count);
-            document.getElementById("nav-stars").textContent = "★ " + fmt(data.stargazers_count);
-          })
-          .catch(() => {
-            document.getElementById("nav-stars").textContent = "★ GitHub";
-          });
-      }
-
-      /* =====================================================================
-       * Language Switcher
-       * ===================================================================== */
-      function applyLanguage(lang) {
-        state.lang = lang;
-        try { localStorage.setItem("mitna_lang", lang); } catch (e) {}
-        document.documentElement.lang = lang === "kr" ? "ko" : "en";
-        document.getElementById("lang-en").classList.toggle("active", lang === "en");
-        document.getElementById("lang-kr").classList.toggle("active", lang === "kr");
-
-        document.querySelectorAll("[data-i18n]").forEach((el) => {
-          const key = el.getAttribute("data-i18n");
-          if (I18N[lang][key] !== undefined) el.textContent = I18N[lang][key];
-        });
-        document.querySelectorAll("[data-i18n-html]").forEach((el) => {
-          const key = el.getAttribute("data-i18n-html");
-          if (I18N[lang][key] !== undefined) el.innerHTML = I18N[lang][key];
-        });
-
-        searchInput.placeholder = I18N[lang].licSearchPh;
-        renderScenarios();
-        renderSnippet();
-        renderPillDrawer();
-        renderTelemetry();
-        renderLicense();
-      }
-
-      function switchTab(tabName) {
-        state.tab = tabName;
-        document.querySelectorAll(".tab-btn").forEach((b) => {
-          const on = b.dataset.tab === tabName;
-          b.classList.toggle("active", on);
-          b.setAttribute("aria-selected", String(on));
-        });
-        renderSnippet();
-      }
-
-      // Wire events
-      document.getElementById("lang-en").addEventListener("click", () => applyLanguage("en"));
-      document.getElementById("lang-kr").addEventListener("click", () => applyLanguage("kr"));
-
-      const mobileBtn = document.getElementById("mobile-menu-btn");
-      const mobileDrawer = document.getElementById("mobile-drawer");
-      mobileBtn.addEventListener("click", () => {
-        const open = mobileDrawer.classList.toggle("open");
-        mobileBtn.setAttribute("aria-expanded", String(open));
-      });
-      mobileDrawer.querySelectorAll("a").forEach((a) => {
-        a.addEventListener("click", () => {
-          mobileDrawer.classList.remove("open");
-          mobileBtn.setAttribute("aria-expanded", "false");
-        });
-      });
-
-      document.querySelectorAll(".pill-btn").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          const key = btn.dataset.pillInfo;
-          state.activePill = state.activePill === key ? null : key;
-          renderPillDrawer();
-        });
-      });
-      document.getElementById("pill-drawer-close").addEventListener("click", () => {
-        state.activePill = null;
-        renderPillDrawer();
-      });
-
-      document.getElementById("btn-share-x").addEventListener("click", () => {
-        const text = state.lang === "kr"
-          ? "MIT + NO ANTHROPIC License (MITNA-1.0) — 일반 개발자와 클로드 사용자에겐 자유, 앤트로픽 본사 학습·열람은 금지"
-          : "MIT + NO ANTHROPIC License (MITNA-1.0) — Permissive MIT terms for everyone except Anthropic, PBC.";
-        window.open(
-          `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(PAGE_URL)}`,
-          "_blank",
-          "noopener,noreferrer"
-        );
-      });
-      document.getElementById("btn-share-copy").addEventListener("click", () => {
-        copyText(PAGE_URL);
-      });
-
-      document.querySelectorAll(".scenario-btn").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          state.scenario = btn.dataset.scenario;
-          renderScenarios();
-        });
-      });
-
-      document.querySelectorAll(".tab-btn").forEach((btn) => {
-        btn.addEventListener("click", () => switchTab(btn.dataset.tab));
-      });
-
-      document.getElementById("btn-jump-worker").addEventListener("click", () => {
-        switchTab("worker");
-      });
-
-      document.getElementById("block-claude-user").addEventListener("change", (e) => {
-        state.blockClaudeUser = e.target.checked;
-        renderSnippet();
-      });
-
-      nameInput.addEventListener("input", () => {
-        renderLicense();
-        renderSnippet();
-      });
-      yearInput.addEventListener("input", () => {
-        renderLicense();
-        renderSnippet();
-      });
-
-      searchInput.addEventListener("input", (e) => {
-        state.searchQuery = e.target.value;
-        renderLicense();
-      });
-
-      document.getElementById("btn-copy-diag").addEventListener("click", () => {
-        copyText(JSON.stringify(latestDiagnostics, null, 2));
-      });
-      document.getElementById("btn-copy-snippet").addEventListener("click", () => {
-        copyText(getActiveSnippet().code);
-      });
-      document.getElementById("btn-dl-snippet").addEventListener("click", () => {
-        const snip = getActiveSnippet();
-        if (snip.downloadName) downloadTextFile(snip.downloadName, snip.code + "\n");
-      });
-      document.getElementById("btn-copy-license").addEventListener("click", () => {
-        copyText(buildLicenseText());
-      });
-      document.getElementById("btn-download-license").addEventListener("click", () => downloadTextFile("LICENSE", buildLicenseText()));
-      document.getElementById("btn-download-top").addEventListener("click", () => downloadTextFile("LICENSE", buildLicenseText()));
-
-      document.querySelectorAll(".copy-addr").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          const label = btn.dataset.label || "";
-          const msg = state.lang === "kr"
-            ? `${label} 주소가 복사됐어요!`
-            : `${label} address copied!`;
-          copyText(btn.dataset.addr, msg);
-        });
-      });
-
-      const progressBar = document.getElementById("scroll-progress");
-      window.addEventListener("scroll", () => {
-        const doc = document.documentElement;
-        const max = doc.scrollHeight - doc.clientHeight;
-        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
-        progressBar.style.width = Math.min(100, Math.max(0, pct)) + "%";
-      }, { passive: true });
-
-      applyLanguage(state.lang);
-      fetchRepoStats();
-    })();
+    document.querySelectorAll(".copy-wal").forEach((btn) => {
+      btn.addEventListener("click", () => copyText(btn.dataset.addr, "Wallet address copied!"));
+    });
   </script>
 </body>
 </html>

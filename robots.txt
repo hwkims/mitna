@@ -1,39 +1,57 @@
-# MITNA-1.0: Block Anthropic training & search bots
-# Place at your domain root (e.g. https://example.com/robots.txt)
-#
-# User-initiated Anthropic tools (§2(c)):
-# - Claude-User (user-triggered fetcher) and Claude-Agent (hosted browser agent)
-#   are left open by default so independent users can access pages via Claude.
-# - To disallow them too, uncomment the optional section below.
+# MITNA-2.0 — Search-Friendly SEO + AI Training & Anthropic Opt-Out
+# Search engines (Google, Bing, Naver Yeti, Daum, DuckDuckGo, Applebot) are FULLY ALLOWED.
+# AI training pipelines and Anthropic crawlers are EXPLICITLY BLOCKED.
+# Host-root note: for GitHub project pages, mirror this file at hwkims/hwkims.github.io/robots.txt.
 
-# Shared AI training opt-out signal (IETF AIPREF draft)
-# Recognized by Anthropic since Oct 30, 2026; does NOT block crawling on its own
+Sitemap: https://hwkims.github.io/mitna/sitemap.xml
+License: https://hwkims.github.io/mitna/license.xml
+
+# Cloudflare Content Signals: search indexing YES, AI input & training NO
+Content-Signal: search=yes, ai-input=no, ai-train=no
+
+# Explicit Allow for major search engines (preserves full SEO visibility)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# Shared IETF AI training opt-out signal (does not restrict search indexing)
 User-agent: __usage_ai-training
 Disallow: /
 
-# Anthropic training & search crawlers (explicit rules take precedence)
+# Default rule: allow search crawling, opt out of AI training (IETF AIPREF)
+User-agent: *
+Allow: /
+Content-Usage: train-ai=n, ai-use=n
+
+# Block Anthropic crawlers (verify egress IPs via https://claude.com/crawling/bots.json)
 User-agent: ClaudeBot
 Disallow: /
 
 User-agent: Claude-SearchBot
 Disallow: /
 
-# Legacy Anthropic tokens (retained for older crawlers / logs)
 User-agent: Claude-Web
 Disallow: /
 
 User-agent: anthropic-ai
 Disallow: /
 
-# Optional: uncomment to also block user-initiated Anthropic agents
+# Strict Pipeline mode (uncomment both when using LICENSE-STRICT):
 # User-agent: Claude-User
 # Disallow: /
-#
 # User-agent: Claude-Agent
 # Disallow: /
-
-# Allow standard search engines for organic traffic
-User-agent: *
-Allow: /
-
-Sitemap: https://hwkims.github.io/mitna/sitemap.xml
