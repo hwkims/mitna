@@ -1,37 +1,4 @@
-# MITNA-1.0: Block Anthropic training & search bots
-# Place at your domain root (e.g. https://example.com/robots.txt)
-#
-# User-initiated Anthropic tools (§2(c)):
-# - Claude-User (user-triggered fetcher) and Claude-Agent (hosted browser agent)
-#   are left open by default so independent users can access pages via Claude.
-# - To disallow them too, uncomment the optional section below.
-
-# Shared AI training opt-out signal (IETF AIPREF draft)
-# Recognized by Anthropic since Oct 30, 2026; does NOT block crawling on its own
-User-agent: __usage_ai-training
-Disallow: /
-
-# Anthropic training & search crawlers (explicit rules take precedence)
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: Claude-SearchBot
-Disallow: /
-
-# Legacy Anthropic tokens (retained for older crawlers / logs)
-User-agent: Claude-Web
-Disallow: /
-
-User-agent: anthropic-ai
-Disallow: /
-
-# Optional: uncomment to also block user-initiated Anthropic agents
-# User-agent: Claude-User
-# Disallow: /
-#
-# User-agent: Claude-Agent
-# Disallow: /
-
-# Allow standard search engines for organic traffic
 User-agent: *
 Allow: /
+
+Sitemap: https://hwkims.github.io/mitna/sitemap.xml
